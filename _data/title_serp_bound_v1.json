@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "skipped": 0,
+ "skipped_page_ids": [],
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Artificial_intelligence_agents_cap_64db3f_index",
+   "title": "Artificial intelligence agents capabilities reliab: All Topics",
+   "char_count": 62,
+   "bound": 60,
+   "derived_serp_title": "Artificial intelligence agents capabilities reliab: All",
+   "seo_title_set": true
+  }
+ ]
+}

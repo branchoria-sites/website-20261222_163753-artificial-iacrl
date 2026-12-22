@@ -1,0 +1,423 @@
+{
+  "site_id": "freecode-20261222-s4-ai-agents",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "AI Agents Do Real Work, but Can You Trust Them?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1040,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1185,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2028,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What “agent” means—and why the label changes the evidence",
+            "position": 5280,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Capabilities are real in bounded work, not general autonomy",
+            "position": 11338,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Longer tasks fail faster unless errors are caught",
+            "position": 20744,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Benchmarks measure the scaffold as much as the model",
+            "position": 25622,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Tools, memory and permissions determine safe autonomy",
+            "position": 29412,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "High-stakes and physical settings raise the cost of error",
+            "position": 35704,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Labour and governance claims need their own evidence",
+            "position": 40650,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What to demand before treating an agent as reliable",
+            "position": 46910,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 53720,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "But Have You Heard it on Vinyl Funny wall art Poster Print Picture Vintage",
+            "position": 59393,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "ORIGINAL 1979 Apocalypse Now movie poster. Frame NOT included but can negotiate.",
+            "position": 64608,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "\"But First Makeup\" Wall Art Poster – Glam Up Your Space | Available in A3 & A4",
+            "position": 69864,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "\"But First Lipstick\" Wall Art Poster – Glam Up Your Space | Available in A3 & A4",
+            "position": 75110,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 79132,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Do You Keep Tool Using AI Agents Secure?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1055,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1200,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2139,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Prompt injection travels through tools, pages and screenshots",
+            "position": 11693,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Least privilege and sandboxing set the blast radius",
+            "position": 28004,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Layered defences help, but detection is not a boundary",
+            "position": 43288,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Observability, approval gates and incident response",
+            "position": 56396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What credible security evidence would look like",
+            "position": 66730,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 79499,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "security technology Framed Wall Art Poster Canvas Print Picture",
+            "position": 85306,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "security technology Framed Wall Art Poster Canvas Print Picture",
+            "position": 90758,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "security technology Framed Wall Art Poster Canvas Print Picture",
+            "position": 96218,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "security technology Framed Wall Art Poster Canvas Print Picture",
+            "position": 101266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 104710,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Artificial intelligence agents capabilities reliab: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Artificial intelligence agents capabilities reliab",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why AI Agents Fail on Long Multi Step Tasks",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 993,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What counts as a long horizon—and why the evidence is uneven",
+            "position": 5796,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 9729,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 9874,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How errors compound across steps",
+            "position": 23907,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The arithmetic is punishing—but only a model",
+            "position": 25161,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Four mechanisms that turn one slip into a derailed trajectory",
+            "position": 29245,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Recovery is a separate capability",
+            "position": 39307,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What benchmarks miss about recovery",
+            "position": 46446,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practical reliability thresholds and escalation",
+            "position": 57074,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Reliability budgets expose the gap",
+            "position": 58265,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Escalation must be designed, not assumed",
+            "position": 62496,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "What would count as stronger evidence",
+            "position": 69415,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 76095,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Dire Straits Discography - Multi Album Art Poster - Great Christmas Gift",
+            "position": 81801,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "MULTI COLOUR ABSTRACT EYE JOAN MIRO STYLE FRAMED WALL ART POSTER PRINT 4 SIZES",
+            "position": 87075,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NOFX - Discography 2023 Update - Multi Album Art Print - Great Fathers Day Gift",
+            "position": 92340,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "British Sea Power - Discography - Multi Album Art Poster Print - Great Gift",
+            "position": 97276,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 100613,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 20,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

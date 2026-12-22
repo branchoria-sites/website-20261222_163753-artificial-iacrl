@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-22T16:36:41.517689Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Artificial_intelligence_agents_cap_64db3f_index",
+      "title": "Artificial intelligence agents capabilities reliab: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Artificial_intelligence_agents_cap_64db3f",
+      "title": "AI Agents Do Real Work, but Can You Trust Them?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "core_shields"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "other"
+      ],
+      "titles": [
+        "AI Agent Operational Workflow",
+        "Reliability vs Capability Metrics",
+        "Agent Security Control Layers"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+      "title": "How Do You Keep Tool Using AI Agents Secure?",
+      "infographic_count": 3,
+      "templates": [
+        "anatomy_callouts",
+        "timeline_history",
+        "comparison_columns"
+      ],
+      "roles": [
+        "taxonomy",
+        "chronology",
+        "comparison"
+      ],
+      "titles": [
+        "Computer Use Agent Attack Vectors",
+        "Defensive Containment Architecture",
+        "Agent Authority vs Damage"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+      "title": "Why AI Agents Fail on Long Multi Step Tasks",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "grid_stats",
+        "cards_grid"
+      ],
+      "roles": [
+        "process",
+        "data",
+        "summary"
+      ],
+      "titles": [
+        "Mechanisms of Agent Trajectory Failure",
+        "The Arithmetic of Reliability Budgets",
+        "Escalation Tiers for AI Agents"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "brand_config_error": "",
+ "brand_name": "AI Agent Limits",
+ "brand_tokens_searched": [
+  "ai",
+  "agent",
+  "limits"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-22T16:36:41",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ence-agents/' | relative_url }}\" title=\"ai agent limits\"> <div class=\"ct-node-thumb\">...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 4,
+ "verdict": "coherent",
+ "warning": false
+}

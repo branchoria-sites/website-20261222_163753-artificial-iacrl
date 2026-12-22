@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Artificial_intelligence_agents_cap_64db3f": {
+      "permalink": "/artificial-intelligence-agents/",
+      "title": "AI Agents Do Real Work, but Can You Trust Them?"
+    },
+    "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f": {
+      "permalink": "/how-do-you-keep-tool-using-ai-agents/",
+      "title": "How Do You Keep Tool Using AI Agents Secure?"
+    },
+    "Artificial_intelligence_agents_cap_64db3f_index": {
+      "permalink": "/artificial-intelligence-agents-capabilities-reliab/contents/",
+      "title": "Artificial intelligence agents capabilities reliab: All Topics"
+    },
+    "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9": {
+      "permalink": "/why-ai-agents-fail-on-long-multi-step/",
+      "title": "Why AI Agents Fail on Long Multi Step Tasks"
+    }
+  },
+  "records": []
+}

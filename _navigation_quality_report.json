@@ -1,0 +1,354 @@
+{
+  "generated_at_utc": "2026-12-22T16:36:41.528614Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 9,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.25,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 29
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_index",
+        "title": "All Topics",
+        "permalink": "/artificial-intelligence-agents-capabilities-reliab/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_index",
+        "title": "All Topics",
+        "permalink": "/artificial-intelligence-agents-capabilities-reliab/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f",
+        "title": "AI Agents Do Real Work, but Can You Trust Them?",
+        "permalink": "/artificial-intelligence-agents/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "title": "How Do You Keep Tool Using AI Agents Secure?",
+        "permalink": "/how-do-you-keep-tool-using-ai-agents/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "title": "Why AI Agents Fail on Long Multi Step Tasks",
+        "permalink": "/why-ai-agents-fail-on-long-multi-step/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_index",
+        "title": "All Topics",
+        "permalink": "/artificial-intelligence-agents-capabilities-reliab/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f",
+        "title": "AI Agents Do Real Work, but Can You Trust Them?",
+        "permalink": "/artificial-intelligence-agents/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "title": "How Do You Keep Tool Using AI Agents Secure?",
+        "permalink": "/how-do-you-keep-tool-using-ai-agents/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "title": "Why AI Agents Fail on Long Multi Step Tasks",
+        "permalink": "/why-ai-agents-fail-on-long-multi-step/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "child"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "child"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "child"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "parent"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "sibling"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "ancestor"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "parent"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "sibling"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "ancestor"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "parent"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "ancestor"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "related_report"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_index",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9",
+        "to": "Artificial_intelligence_agents_cap_64db3f_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

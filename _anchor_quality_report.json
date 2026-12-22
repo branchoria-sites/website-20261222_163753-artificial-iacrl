@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "links_scanned": 99,
+  "unreadable_destination_total": 9,
+  "links": [
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.ibm.com/think/topics/ai-agents",
+      "target": "https://www.ibm.com/think/topics/ai-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1017/9781009258227.003",
+      "target": "https://doi.org/10.1017/9781009258227.003",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://arxiv.org/abs/2602.16666",
+      "target": "https://arxiv.org/abs/2602.16666",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://proceedings.mlr.press/v306/rabanser26a.html",
+      "target": "https://proceedings.mlr.press/v306/rabanser26a.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.bbc.co.uk/rd/articles/2025-05-ai-agents-challenges-summary",
+      "target": "https://www.bbc.co.uk/rd/articles/2025-05-ai-agents-challenges-summary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1109/icaira72375.2026.11769133",
+      "target": "https://doi.org/10.1109/icaira72375.2026.11769133",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1016/j.artint.2020.103367",
+      "target": "https://doi.org/10.1016/j.artint.2020.103367",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.18469/ikt.2022.20.3.11",
+      "target": "https://doi.org/10.18469/ikt.2022.20.3.11",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1016/j.engappai.2024.109771",
+      "target": "https://doi.org/10.1016/j.engappai.2024.109771",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.51628/001c.94404",
+      "target": "https://doi.org/10.51628/001c.94404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.18254/s207751800030749-2",
+      "target": "https://doi.org/10.18254/s207751800030749-2",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1016/j.intell.2024.101858",
+      "target": "https://doi.org/10.1016/j.intell.2024.101858",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.dqindia.com/business-technologies/coforge-expands-azure-ai-capabilities-to-automate-it-operations-12933897",
+      "target": "https://www.dqindia.com/business-technologies/coforge-expands-azure-ai-capabilities-to-automate-it-operations-12933897",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.msn.com/en-us/money/technology/jpmorgan-launches-ai-agents-can-wealth-management-growth-accelerate/ar-AA2k3MM7",
+      "target": "https://www.msn.com/en-us/money/technology/jpmorgan-launches-ai-agents-can-wealth-management-growth-accelerate/ar-AA2k3MM7",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.4028/www.scientific.net/amm.182-183.878",
+      "target": "https://doi.org/10.4028/www.scientific.net/amm.182-183.878",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.33619/2414-2948/133/23",
+      "target": "https://doi.org/10.33619/2414-2948/133/23",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.70593/978-93-49910-40-9\\_10",
+      "target": "https://doi.org/10.70593/978-93-49910-40-9_10",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-agents-set-to-reshape-indian-workplaces-as-93-of-leaders-plan-adoption/136146397",
+      "target": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-agents-set-to-reshape-indian-workplaces-as-93-of-leaders-plan-adoption/136146397",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.ibtimes.co.uk/ai-agents-could-soon-discover-new-knowledge-says-openais-sam-altman-what-does-that-really-mean-1735018",
+      "target": "https://www.ibtimes.co.uk/ai-agents-could-soon-discover-new-knowledge-says-openais-sam-altman-what-does-that-really-mean-1735018",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://cortist.com/ai-agents/",
+      "target": "https://cortist.com/ai-agents/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://gulfnews.com/gn-focus/why-artificial-intelligence-means-business-1.500772928",
+      "target": "https://gulfnews.com/gn-focus/why-artificial-intelligence-means-business-1.500772928",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.3390/su18094320",
+      "target": "https://doi.org/10.3390/su18094320",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.14264/069c54a",
+      "target": "https://doi.org/10.14264/069c54a",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.1007/s11229-022-03975-6",
+      "target": "https://doi.org/10.1007/s11229-022-03975-6",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://cyber.harvard.edu/story/2026-02/towards-science-ai-agent-reliability",
+      "target": "https://cyber.harvard.edu/story/2026-02/towards-science-ai-agent-reliability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://peterkirgis.github.io/research/reliability",
+      "target": "https://peterkirgis.github.io/research/reliability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.mdpi.com/2673-2688/7/10/391",
+      "target": "https://www.mdpi.com/2673-2688/7/10/391",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://techgenyz.com/artificial-intelligence/agent-evaluation-frameworks/",
+      "target": "https://techgenyz.com/artificial-intelligence/agent-evaluation-frameworks/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.techradar.com/pro/artificial-intelligence-agents-need-access-not-secrets",
+      "target": "https://www.techradar.com/pro/artificial-intelligence-agents-need-access-not-secrets",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.theguardian.com/technology/2026/jul/22/openai-hugging-face-hacked-data-risks",
+      "target": "https://www.theguardian.com/technology/2026/jul/22/openai-hugging-face-hacked-data-risks",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.theguardian.com/commentisfree/2026/mar/06/moltbook-risk-ai-agents-artificial-life",
+      "target": "https://www.theguardian.com/commentisfree/2026/mar/06/moltbook-risk-ai-agents-artificial-life",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://doi.org/10.7249/rra4250-1",
+      "target": "https://doi.org/10.7249/rra4250-1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://i-hls.com/archives/143249",
+      "target": "https://i-hls.com/archives/143249",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://www.theguardian.com/technology/2025/may/14/ai-can-spontaneously-develop-human-like-communication-study-finds",
+      "target": "https://www.theguardian.com/technology/2025/may/14/ai-can-spontaneously-develop-human-like-communication-study-finds",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://en.wikipedia.org/wiki/AI\\_safety",
+      "target": "https://en.wikipedia.org/wiki/AI_safety",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://en.wikipedia.org/wiki/Existential\\_risk\\_from\\_artificial\\_intelligence",
+      "target": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f.md",
+      "anchor": "https://arxiv.org/html/2602.16666v1",
+      "target": "https://arxiv.org/html/2602.16666v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.2139/ssrn.6870178",
+      "target": "https://doi.org/10.2139/ssrn.6870178",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7505299",
+      "target": "https://doi.org/10.2139/ssrn.7505299",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.5281/zenodo.23391600",
+      "target": "https://doi.org/10.5281/zenodo.23391600",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2506.08837",
+      "target": "https://arxiv.org/abs/2506.08837",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://www.bleepingcomputer.com/news/security/how-to-keep-ai-agents-within-their-permissions/",
+      "target": "https://www.bleepingcomputer.com/news/security/how-to-keep-ai-agents-within-their-permissions/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2603.28551",
+      "target": "https://arxiv.org/abs/2603.28551",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.1109/cars70730.2026.11826655",
+      "target": "https://doi.org/10.1109/cars70730.2026.11826655",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.14722/ndss.2026.230675",
+      "target": "https://doi.org/10.14722/ndss.2026.230675",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://proceedings.iclr.cc/paper\\_files/paper/2026/hash/28e4c3696637ac727051a2922643ec6a-Abstract-Conference.html",
+      "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/28e4c3696637ac727051a2922643ec6a-Abstract-Conference.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2608.06477",
+      "target": "https://arxiv.org/abs/2608.06477",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://proceedings.iclr.cc/paper\\_files/paper/2026/hash/505ca7558b83126389727d08f2366b72-Abstract-Conference.html",
+      "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/505ca7558b83126389727d08f2366b72-Abstract-Conference.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.5281/zenodo.19920653",
+      "target": "https://doi.org/10.5281/zenodo.19920653",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2605.17986",
+      "target": "https://arxiv.org/abs/2605.17986",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.18653/v1/2024.findings-acl.624",
+      "target": "https://doi.org/10.18653/v1/2024.findings-acl.624",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://proceedings.neurips.cc/paper\\_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets\\_and\\_Benchmarks\\_Track.html",
+      "target": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://proceedings.neurips.cc/paper\\_files/paper/2025/hash/0c79d6ed1788653643a1ac67b6ea32a7-Abstract-Conference.html",
+      "target": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0c79d6ed1788653643a1ac67b6ea32a7-Abstract-Conference.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.21203/rs.3.rs-12110631/v1",
+      "target": "https://doi.org/10.21203/rs.3.rs-12110631/v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.1007/978-3-032-39143-8\\_25",
+      "target": "https://doi.org/10.1007/978-3-032-39143-8_25",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.5281/zenodo.19805847",
+      "target": "https://doi.org/10.5281/zenodo.19805847",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.21203/rs.3.rs-11851438/v1",
+      "target": "https://doi.org/10.21203/rs.3.rs-11851438/v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.5120/ijca9affef83fcf7",
+      "target": "https://doi.org/10.5120/ijca9affef83fcf7",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2502.08966",
+      "target": "https://arxiv.org/abs/2502.08966",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7660838",
+      "target": "https://doi.org/10.2139/ssrn.7660838",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.20944/preprints202609.1881.v1",
+      "target": "https://doi.org/10.20944/preprints202609.1881.v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.61424/hewtat90",
+      "target": "https://doi.org/10.61424/hewtat90",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.63575/cia.2025.30205",
+      "target": "https://doi.org/10.63575/cia.2025.30205",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.21203/rs.3.rs-12168300/v1",
+      "target": "https://doi.org/10.21203/rs.3.rs-12168300/v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.18653/2026.oracle-main.13",
+      "target": "https://doi.org/10.18653/2026.oracle-main.13",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://doi.org/10.1109/smc63593.2026.11788956",
+      "target": "https://doi.org/10.1109/smc63593.2026.11788956",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
+      "target": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://visualstudiomagazine.com/articles/2026/10/15/microsoft-and-github-keep-giving-ai-agents-more-power-and-more-restrictions.aspx",
+      "target": "https://visualstudiomagazine.com/articles/2026/10/15/microsoft-and-github-keep-giving-ai-agents-more-power-and-more-restrictions.aspx",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://www.jdsupra.com/legalnews/hidden-instructions-compromised-results-5031663/",
+      "target": "https://www.jdsupra.com/legalnews/hidden-instructions-compromised-results-5031663/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2505.14534",
+      "target": "https://arxiv.org/abs/2505.14534",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f.md",
+      "anchor": "https://arxiv.org/abs/2603.21642",
+      "target": "https://arxiv.org/abs/2603.21642",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.20944/preprints202601.0910.v1",
+      "target": "https://doi.org/10.20944/preprints202601.0910.v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.21203/rs.3.rs-10676984/v1",
+      "target": "https://doi.org/10.21203/rs.3.rs-10676984/v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://daicelabs.com/research/the-compounding-problem-why-ai-agents-fail-over-time",
+      "target": "https://daicelabs.com/research/the-compounding-problem-why-ai-agents-fail-over-time",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+      "target": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://ordinaryailabs.com/research-papers/delete-long-horizon-reliability-in-autonomous-agent-systems/",
+      "target": "https://ordinaryailabs.com/research-papers/delete-long-horizon-reliability-in-autonomous-agent-systems/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://techstrong.ai/contributed-content/the-long-horizon-agent-reliability-problem/",
+      "target": "https://techstrong.ai/contributed-content/the-long-horizon-agent-reliability-problem/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://zylos.ai/research/2026-06-22-long-horizon-agent-reliability-science/",
+      "target": "https://zylos.ai/research/2026-06-22-long-horizon-agent-reliability-science/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.61356/j.mawa.2026.13718",
+      "target": "https://doi.org/10.61356/j.mawa.2026.13718",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://appliedaiprep.com/concepts/agent-reliability",
+      "target": "https://appliedaiprep.com/concepts/agent-reliability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://research.mahastrategies.com/atlas/synthetic-intelligence/concepts/reliability-compounding-error",
+      "target": "https://research.mahastrategies.com/atlas/synthetic-intelligence/concepts/reliability-compounding-error",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://vidyal.ai/blog/agent-reliability/",
+      "target": "https://vidyal.ai/blog/agent-reliability/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://misalignmentbench.ai/",
+      "target": "https://misalignmentbench.ai/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://usenaive.ai/blogs/why-ai-agents-fail-in-production",
+      "target": "https://usenaive.ai/blogs/why-ai-agents-fail-in-production",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://arxiv.org/abs/2610.27645",
+      "target": "https://arxiv.org/abs/2610.27645",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://www.openexa.com/research/01-compounding-error.html",
+      "target": "https://www.openexa.com/research/01-compounding-error.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://arxiv.org/abs/2611.13254",
+      "target": "https://arxiv.org/abs/2611.13254",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://arxiv.org/abs/2609.17930",
+      "target": "https://arxiv.org/abs/2609.17930",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.20944/preprints202608.0333.v1",
+      "target": "https://doi.org/10.20944/preprints202608.0333.v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://arxiv.org/abs/2203.09637",
+      "target": "https://arxiv.org/abs/2203.09637",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://arxiv.org/abs/2608.14380",
+      "target": "https://arxiv.org/abs/2608.14380",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://www.vlabsai.com/research/how-long-can-ai-work-alone",
+      "target": "https://www.vlabsai.com/research/how-long-can-ai-work-alone",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.1145/3805760.3814895",
+      "target": "https://doi.org/10.1145/3805760.3814895",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.6771541",
+      "target": "https://doi.org/10.2139/ssrn.6771541",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7276821",
+      "target": "https://doi.org/10.2139/ssrn.7276821",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7559180",
+      "target": "https://doi.org/10.2139/ssrn.7559180",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7580538",
+      "target": "https://doi.org/10.2139/ssrn.7580538",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.7644798",
+      "target": "https://doi.org/10.2139/ssrn.7644798",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9.md",
+      "anchor": "https://doi.org/10.2139/ssrn.6368071",
+      "target": "https://doi.org/10.2139/ssrn.6368071",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "freecode-20261222-s4-ai-agents",
+  "pages_read": 4,
+  "status": "measured"
+}

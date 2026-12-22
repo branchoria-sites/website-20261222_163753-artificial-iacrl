@@ -1,0 +1,54 @@
+[
+ {
+  "year": 2022,
+  "date": "2022",
+  "text": "Compounding prediction error has been studied in learned dynamics models since at least 2022, where a model’s own errors feed into subsequent predictions. Work specifically on language-model agents is newer and more fragmented: it includes preprints on state drift, failure-aware inference, trajectory studies, recovery benchmarks and rewind mechanisms, alongside technical reports and commentary. On",
+  "markers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   16,
+   17,
+   19,
+   20,
+   24
+  ],
+  "page": "/why-ai-agents-fail-on-long-multi-step/",
+  "page_title": "Why AI Agents Fail on Long Multi Step Tasks"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Journalistic reports have also highlighted the risks of unsupervised action: coverage in 2026 described “rogue agents” and hacked-data risks as a warning, and another report claimed that agents were making decisions unknown to supervisors. Those reports are not independent audits, but they illustrate why observability is essential.",
+  "markers": [
+   30,
+   33
+  ],
+  "page": "/artificial-intelligence-agents/",
+  "page_title": "AI Agents Do Real Work, but Can You Trust Them?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "A 2026 layered threat analysis describes a May 2024 vulnerability in a commercial AI email assistant that allegedly allowed attackers to extract sensitive message content by embedding instructions in incoming emails, with no user interaction beyond the assistant processing the message. That account is a secondary analysis rather than an independent audit, but it illustrates the core mechanism: inb",
+  "markers": [
+   12
+  ],
+  "page": "/how-do-you-keep-tool-using-ai-agents/",
+  "page_title": "How Do You Keep Tool Using AI Agents Secure?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "One study on approval-gate visibility and layered defences describes itself as exploratory and single-model, which limits external validity. Research on defending Gemini against indirect prompt injection shows that vendors are actively working on mitigation, but such work is not a substitute for independent red-team evaluation. More broadly, many 2026 papers in this area remain preprints, so their",
+  "markers": [
+   27,
+   33
+  ],
+  "page": "/how-do-you-keep-tool-using-ai-agents/",
+  "page_title": "How Do You Keep Tool Using AI Agents Secure?"
+ }
+]
