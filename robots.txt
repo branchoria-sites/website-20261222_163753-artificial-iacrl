@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://ai-agents.branchoria.com/sitemap.xml
+Sitemap: https://ai-agents.branchoria.com/sitemap.xml
