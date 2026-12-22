@@ -21,6 +21,7 @@
     "total_rendered_commerce_units": 12,
     "total_pages": 3,
     "status": "ok",
+    "expected_commerce_units": 12,
     "cta_gate": null,
     "cta_gate_enabled": true,
     "cta_suppression_reason_counts": {}
@@ -897,17 +898,31 @@
     "schema_version": 1,
     "kind": "stage3_branding_fallback",
     "advisory": true,
-    "record_count": 1,
-    "records": [
-      {
-        "schema_version": 1,
-        "kind": "stage3_branding_fallback",
-        "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "",
-        "placeholder_brand": "Branchoria",
-        "resolved_brand": "AI Agent Limits",
-        "grants_authority": false
-      }
-    ]
+    "record_count": 0,
+    "records": []
+  },
+  "commerce_render_census_built_site": {
+    "schema_version": 1,
+    "kind": "built_site_dom_commerce_census",
+    "render_basis": "rendered_dom",
+    "measured": true,
+    "site_roots": [
+      "D:\\Pholi2\\providers\\freecode\\production\\worktree\\output\\_WORKFLOW_2026-12-22_142854\\_stage4_publish_repo_20261222_163801\\_site_local_smoke"
+    ],
+    "html_pages": 11,
+    "totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 12,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 12
+    },
+    "pre_build_totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 12,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 12
+    },
+    "pre_build_status": "ok",
+    "refreshed_at_utc": "2026-12-22T16:38:10.102734Z"
   }
 }
