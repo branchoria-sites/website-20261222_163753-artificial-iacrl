@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261222_163753-artificial-iacrl/sitemap.xml
+Sitemap: http://ai-agents.branchoria.com/sitemap.xml
