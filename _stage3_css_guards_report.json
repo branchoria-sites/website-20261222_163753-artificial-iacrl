@@ -4,9 +4,9 @@
   "scroll_offset": {
     "css_constructs": {
       "custom_property_definitions": 418,
-      "declarations": 8595,
-      "rule_blocks": 2589,
-      "rules_with_declarations": 2585
+      "declarations": 8603,
+      "rule_blocks": 2591,
+      "rules_with_declarations": 2587
     },
     "custom_property_scopes": {
       "--accent": {
@@ -1215,7 +1215,7 @@
     ],
     "long_word_policy_present": true,
     "page_overflow_clip_present": true,
-    "rule_count": 2572,
+    "rule_count": 2574,
     "schema_version": 2,
     "small_phone_viewport_px": 320,
     "text_contexts": [

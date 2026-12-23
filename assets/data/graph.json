@@ -2,52 +2,52 @@
  "nodes": [
   {
    "id": "/artificial-intelligence-agents/",
-   "label": "AI Agents Do Real Work, but Can You Trust Them?",
+   "label": "What AI Agents Can Do, and Where They Still Fail",
    "kind": "page",
-   "words": 1714
+   "words": 1998
   },
   {
-   "id": "/how-do-you-keep-tool-using-ai-agents/",
-   "label": "How Do You Keep Tool Using AI Agents Secure?",
+   "id": "/why-ai-agents-pass-benchmarks-and-still/",
+   "label": "Why AI Agents Pass Benchmarks and Still Fail the Job",
    "kind": "page",
-   "words": 1856
+   "words": 1882
   },
   {
-   "id": "/why-ai-agents-fail-on-long-multi-step/",
-   "label": "Why AI Agents Fail on Long Multi Step Tasks",
+   "id": "/can-ai-agents-be-trusted-with-real/",
+   "label": "Can AI Agents Be Trusted with Real Passwords and Permissions?",
    "kind": "page",
-   "words": 2163
+   "words": 2405
   }
  ],
  "edges": [
   {
    "source": "/artificial-intelligence-agents/",
-   "target": "/how-do-you-keep-tool-using-ai-agents/",
+   "target": "/can-ai-agents-be-trusted-with-real/",
    "kind": "links_to"
   },
   {
    "source": "/artificial-intelligence-agents/",
-   "target": "/why-ai-agents-fail-on-long-multi-step/",
+   "target": "/why-ai-agents-pass-benchmarks-and-still/",
    "kind": "links_to"
   },
   {
-   "source": "/how-do-you-keep-tool-using-ai-agents/",
+   "source": "/why-ai-agents-pass-benchmarks-and-still/",
    "target": "/artificial-intelligence-agents/",
    "kind": "links_to"
   },
   {
-   "source": "/how-do-you-keep-tool-using-ai-agents/",
-   "target": "/why-ai-agents-fail-on-long-multi-step/",
+   "source": "/why-ai-agents-pass-benchmarks-and-still/",
+   "target": "/can-ai-agents-be-trusted-with-real/",
    "kind": "links_to"
   },
   {
-   "source": "/why-ai-agents-fail-on-long-multi-step/",
+   "source": "/can-ai-agents-be-trusted-with-real/",
    "target": "/artificial-intelligence-agents/",
    "kind": "links_to"
   },
   {
-   "source": "/why-ai-agents-fail-on-long-multi-step/",
-   "target": "/how-do-you-keep-tool-using-ai-agents/",
+   "source": "/can-ai-agents-be-trusted-with-real/",
+   "target": "/why-ai-agents-pass-benchmarks-and-still/",
    "kind": "links_to"
   }
  ]

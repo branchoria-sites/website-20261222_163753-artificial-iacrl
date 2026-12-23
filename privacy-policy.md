@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-22 16:36:28"
+last_modified_at: "2026-12-23 09:46:47"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -25,7 +25,7 @@ toc_items:
     text: "Changes"
     id: "changes"
 ---
-AI Agent Limits is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
+AI Agents is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 
 ## Hosting
 
@@ -49,4 +49,4 @@ We do not sell personal information, we do not run user profiles or newsletters,
 
 ## Changes
 
-This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-22.
+This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-23.

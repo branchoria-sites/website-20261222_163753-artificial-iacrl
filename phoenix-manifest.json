@@ -1,29 +1,32 @@
 {
   "schema_version": "1.2",
   "site": {
-    "id": "freecode-20261222-s4-ai-agents",
+    "id": "freecode-20261223-regen-ai-agents",
     "identity_source": "legacy_job_id",
     "network": "unassigned",
-    "title": "AI Agent Limits",
-    "canonical_url": "http://ai-agents.branchoria.com",
-    "description": "Practical guides on AI Agent Limits, organized for fast browsing and comparison.",
-    "primary_focus_id": "",
-    "focus_ids": [],
+    "title": "AI Agents",
+    "canonical_url": "https://ai-agents.branchoria.com",
+    "description": "Practical guides on AI Agents, organized for fast browsing and comparison.",
+    "primary_focus_id": "ai",
+    "focus_ids": [
+      "ai",
+      "technology"
+    ],
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-d40433a36791444b6fba",
-  "previous_release_id": "release-d40433a36791444b6fba",
-  "generated_at": "2026-12-22T16:36:27Z",
+  "release_id": "release-1d0a6e525fdd2008ebf2",
+  "previous_release_id": "",
+  "generated_at": "2026-12-23T09:46:47Z",
   "entity_entrypoints": [],
   "pages": [
     {
-      "id": "freecode-20261222-s4-ai-agents:page:0f84adb37abe24e36d188220",
+      "id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7",
       "logical_id": "artificial-intelligence-agents-cap-64db3f",
       "identity_source": "article_manifest",
       "canonical_url": "https://ai-agents.branchoria.com/artificial-intelligence-agents/",
-      "title": "AI Agents Do Real Work, but Can You Trust Them?",
-      "summary": "Artificial intelligence (AI) agents are systems that use language models or learned policies to plan, call tools, and act in software or physical environments over multiple steps.",
+      "title": "What AI Agents Can Do, and Where They Still Fail",
+      "summary": "Artificial intelligence agents are systems that pursue a goal over several steps by combining a model or policy with memory, tools and an environment in which to act. That combination produces real capability: agents can decompose tasks, retrieve information, call APIs, write and test code, or respond to sensor data in physical settings.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -37,24 +40,24 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:c7dde5b1ff7eafdb6efa73e0357a109f4ded7947bee055c10e7297bc85bd5bc7",
-      "reconciliation_fingerprint": "sha256:2ef5d19c3fcc1980b76dd8f56a044ab4d4d8c01a50117f3101b0753eaeae2862",
-      "updated_at": "2026-12-22T16:03:19Z"
+      "content_fingerprint": "sha256:6fa5b1f3ea3adca5d64451193ffc3f15ca116bb22cf082d0a31c418420d4da0b",
+      "reconciliation_fingerprint": "sha256:8ac7c19bde93e07f03fec28cf9ff589db4a1bf62bfe0613331eaa1c17e91aebf",
+      "updated_at": "2026-12-23T09:46:29Z"
     },
     {
-      "id": "freecode-20261222-s4-ai-agents:page:eca0622fa7d11c412f8797cc",
-      "logical_id": "artificial-intelligence-agents-cap-64db3f-agent-tool-security-b6672f",
+      "id": "freecode-20261223-regen-ai-agents:page:36623da5cc548d48dbab19cb",
+      "logical_id": "artificial-intelligence-agents-cap-64db3f-agent-reliability-evaluation-c8dc23",
       "identity_source": "article_manifest",
-      "canonical_url": "https://ai-agents.branchoria.com/how-do-you-keep-tool-using-ai-agents/",
-      "title": "How Do You Keep Tool Using AI Agents Secure?",
-      "summary": "Granting agents access to tools and credentials creates prompt-injection and permission risks that need concrete controls, not trust.",
+      "canonical_url": "https://ai-agents.branchoria.com/why-ai-agents-pass-benchmarks-and-still/",
+      "title": "Agent Reliability",
+      "summary": "Headline benchmark scores say little about whether an agent repeats its success, recovers from errors, or fails in a way you can survive.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "freecode-20261222-s4-ai-agents:page:0f84adb37abe24e36d188220"
+        "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
       },
       "tags": [
         "artificial-intelligence-agents-capabilities-reliab",
-        "agent-tool-security"
+        "agent-reliability"
       ],
       "entities": [],
       "entity_ids": [],
@@ -62,20 +65,45 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:515577ffb0f643bdac2eee31ef131b5b9e96fd7b334f36b4ff0a22df22cfaac1",
-      "reconciliation_fingerprint": "sha256:18d5bb9ecac761fb69c595c4b3a0638437ce83ea7aa0030a4da8f57dd0ffb9d0",
-      "updated_at": "2026-12-22T16:03:23Z"
+      "content_fingerprint": "sha256:fcb7f3e4efaf96c2f659f99e5d10b1b72e7f2d725d5263631ab04506230ddaf4",
+      "reconciliation_fingerprint": "sha256:d64ab7a8c43dca44e01851be0b6a945e2097a57986ac1025e9bf182c38ee4226",
+      "updated_at": "2026-12-23T09:46:43Z"
     },
     {
-      "id": "freecode-20261222-s4-ai-agents:page:9500e21367c00a55b4831f14",
+      "id": "freecode-20261223-regen-ai-agents:page:53a41621261a1afdeae22431",
+      "logical_id": "artificial-intelligence-agents-cap-64db3f-agent-security-permissions-273fa5",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://ai-agents.branchoria.com/can-ai-agents-be-trusted-with-real/",
+      "title": "Agent Security",
+      "summary": "An agent that can read files and call tools can be tricked into leaking data, so its permissions matter as much as its model.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
+      },
+      "tags": [
+        "artificial-intelligence-agents-capabilities-reliab",
+        "agent-security"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b8872a840b090301b5e3b3f7d1bc587faad7ecc8666e0ccf9d405f2904ce4585",
+      "reconciliation_fingerprint": "sha256:69df2a27e2b16d7f433f35ef59cd3e6bfa648565d6c3e3bbcd58f7982d19df00",
+      "updated_at": "2026-12-23T09:46:38Z"
+    },
+    {
+      "id": "freecode-20261223-regen-ai-agents:page:24add11bbc2d0ebeea7c1b88",
       "logical_id": "artificial-intelligence-agents-cap-64db3f:index",
       "identity_source": "generated_parent_logical_id",
       "canonical_url": "https://ai-agents.branchoria.com/artificial-intelligence-agents-capabilities-reliab/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Artificial intelligence agents capabilities reliab, covering How Do You Keep Tool Using AI Agents Secure? and Why AI Agents Fail on Long Multi Step Tasks.",
+      "summary": "Guide to sub-topic pages of Artificial intelligence agents capabilities reliab, covering Agent Reliability and Agent Security.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "freecode-20261222-s4-ai-agents:page:0f84adb37abe24e36d188220"
+        "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
       },
       "tags": [],
       "entities": [],
@@ -84,34 +112,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:51464c75c036fc506a6778c731afef6fa4f56658751f07953840c1dd7e628dcb",
-      "reconciliation_fingerprint": "sha256:32dca9b6ad8d05d2e75480039a9ff64a20de06e5bd3fb85582edf5cd32025261",
-      "updated_at": "2026-12-22"
-    },
-    {
-      "id": "freecode-20261222-s4-ai-agents:page:5f3e79ed1270a6773bce29df",
-      "logical_id": "artificial-intelligence-agents-cap-64db3f-long-horizon-reliability-caebf9",
-      "identity_source": "article_manifest",
-      "canonical_url": "https://ai-agents.branchoria.com/why-ai-agents-fail-on-long-multi-step/",
-      "title": "Why AI Agents Fail on Long Multi Step Tasks",
-      "summary": "Long tasks expose compounding mistakes and weak recovery, so one early error can quietly derail an otherwise capable agent.",
-      "hierarchy": {
-        "level": 2,
-        "parent_id": "freecode-20261222-s4-ai-agents:page:0f84adb37abe24e36d188220"
-      },
-      "tags": [
-        "artificial-intelligence-agents-capabilities-reliab",
-        "long-horizon-reliability"
-      ],
-      "entities": [],
-      "entity_ids": [],
-      "collection_ids": [],
-      "time_periods": [],
-      "topic_ids": [],
-      "geography_ids": [],
-      "content_fingerprint": "sha256:e0de6d54efc13a1fa7437db9b79c4cd7680582a39d227a5cd1b0e14b46f10970",
-      "reconciliation_fingerprint": "sha256:c6babf3d4bdfc5683b76645b3d2e285a623d97e89f7334a10befeb0725187ffb",
-      "updated_at": "2026-12-22T16:03:27Z"
+      "content_fingerprint": "sha256:938cc14dc4b8dbc4a21b127bb7d65108a1c232f074d1ea2722ef4ff4a3885b20",
+      "reconciliation_fingerprint": "sha256:2df6aeae2fd81a819416e653574b3b1872aadb6e543c932d189add909e05a987",
+      "updated_at": "2026-12-23"
     }
   ]
 }

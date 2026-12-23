@@ -3091,7 +3091,12 @@ body.page-article .article-body > .page-media-action-shell-direct > a > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > a > img {
   max-height: var(--lead-image-max-height);
-  width: auto;
+  /* CLS: a definite width lets the img width/height attributes resolve the
+     height through aspect-ratio before a lazy image decodes. With `width: auto`
+     a not-yet-loaded lazy article image collapsed to a few pixels and pushed
+     the heading, caption and following prose when it expanded on load. */
+  width: 100%;
+  height: auto;
   max-width: 100%;
   object-fit: contain;
 }
@@ -7882,8 +7887,8 @@ body.profile-editorial .topic-card-grid-featured,
 
 /* Visual DNA overrides (deterministic per site) */
 :root {
-  --font-heading-stack: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback", "Avenir Next", "Segoe UI", sans-serif;
-  --font-body-stack: "Lora", "Lora Fallback", Georgia, serif;
+  --font-heading-stack: "Sora", "Sora Fallback", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body-stack: "Public Sans", "Public Sans Fallback", "Segoe UI", sans-serif;
   --brand: #205fa8;
   --brand-dark: #19457b;
   --accent: #b25300;
@@ -15055,6 +15060,32 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
     max-height: min(68vh, 32rem);
     height: auto;
     object-fit: contain;
+  }
+
+  /* CLS: generator illustrations are 16:9 SVG figures named "-Illustration-".
+     The shrink-to-fit SVG exception above matched them too, so a lazy
+     illustration had `width: auto` and no decoded intrinsic size on mobile and
+     collapsed to 2px; it then expanded to the full column on decode and pushed
+     the rest of the article down (CLS ~0.21-0.27). A definite column width
+     lets the width/height attributes reserve the box before decode. */
+  body.page-article .article-body > figure:has(img[src$=".svg" i]) img[src*="-Illustration-" i],
+  body.page-article .article-body > figure:has(img[src$=".svg" i]) img[data-theme-src-dark*="-Illustration-" i],
+  body.page-article .page-media-action-shell-direct:has(> a > img[src$=".svg" i]) > a > img[src*="-Illustration-" i],
+  body.page-article .page-media-action-shell-direct:has(> a > img[src$=".svg" i]) > a > img[data-theme-src-dark*="-Illustration-" i] {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  /* CLS: the JS-added action shell around a figure image is `fit-content`;
+     a lazy overview image inside it had no intrinsic width yet, so the
+     percentage max-width resolved against the shrink-to-fit parent and it
+     collapsed (8px) before expanding to the column. */
+  body.page-article .article-body > figure .page-media-action-shell-direct {
+    width: 100%;
   }
 
   .fr-book-card {

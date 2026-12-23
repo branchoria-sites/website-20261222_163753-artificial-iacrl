@@ -12,6 +12,16 @@
   {
    "schema_version": 1,
    "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5",
+   "title": "Can AI Agents Be Trusted with Real Passwords and Permissions?",
+   "char_count": 61,
+   "bound": 60,
+   "derived_serp_title": "Can AI Agents Be Trusted with Real Passwords",
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
    "page_id": "Artificial_intelligence_agents_cap_64db3f_index",
    "title": "Artificial intelligence agents capabilities reliab: All Topics",
    "char_count": 62,

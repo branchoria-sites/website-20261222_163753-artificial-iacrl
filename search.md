@@ -5,7 +5,7 @@ permalink: /search/
 search_page: true
 robots: noindex, nofollow
 sitemap: false
-description: "Practical guides on AI Agent Limits, organized for fast browsing and comparison."
+description: "Practical guides on AI Agents, organized for fast browsing and comparison."
 ---
 
 <section class="search-page" data-search-page>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" data-theme="dark" data-semantic-intent="taxonomy_list" data-relation-type="taxonomy" data-site-visual-identity="signal-cobalt" role="img">
-  <title>Agent Security Control Layers</title>
+  <title>Adversarial Machine Learning Risks</title>
   <style>:root {
     --background: #0f172a;
     --panel: #1e293b;
@@ -176,180 +176,124 @@
     --accent-text-12: #c2410c;
 }</style>
   <rect x="0" y="0" width="1920" height="1080" fill="#0f172a" stroke="none" id="programmatic_background"/>
-  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="555.0" y2="555.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
+  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="85.0" y2="85.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
   <defs>
-    <filter id="svg5ee5080d-core-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <pattern id="svg4e271b41-napkin-hatch" patternUnits="userSpaceOnUse" width="12" height="12">
+      <path d="M -3 12 L 12 -3 M 0 15 L 15 0" fill="none" stroke="var(--primary-text)" stroke-width="1" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="svg4e271b41-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="var(--shadow-color)" flood-opacity="0.12"/>
     </filter>
-    <radialGradient id="svg5ee5080d-universal-edge-vignette" cx="50%" cy="50%" r="72%">
+    <marker id="svg4e271b41-arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="var(--accent-1)"/>
+    </marker>
+    <filter id="svg4e271b41-text-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="var(--shadow-color)" flood-opacity="0.4"/>
+    </filter>
+    <radialGradient id="svg4e271b41-universal-edge-vignette" cx="50%" cy="50%" r="72%">
       <stop offset="0%" stop-color="var(--background)" stop-opacity="0"/>
       <stop offset="72%" stop-color="var(--background)" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="var(--primary-text)" stop-opacity="0.08"/>
     </radialGradient>
-    <linearGradient id="svg5ee5080d-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="svg4e271b41-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="var(--art-sheen)" stop-opacity="var(--art-sheen-opacity)"/>
       <stop offset="46%" stop-color="var(--art-sheen)" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="var(--art-panel-tint)" stop-opacity="0.14"/>
     </linearGradient>
-    <radialGradient id="svg5ee5080d-universal-icon-aura" cx="50%" cy="42%" r="64%">
+    <radialGradient id="svg4e271b41-universal-icon-aura" cx="50%" cy="42%" r="64%">
       <stop offset="0%" stop-color="var(--art-glow)" stop-opacity="var(--art-glow-opacity)"/>
       <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
     </radialGradient>
-    <filter id="svg5ee5080d-text-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="var(--shadow-color)" flood-opacity="0.4"/>
-    </filter>
-    <filter id="svg5ee5080d-shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.08"/>
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="var(--shadow-color)" flood-opacity="0.12"/>
-    </filter>
-    <marker id="svg5ee5080d-arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
-      <polygon points="0 0, 10 3.5, 0 7" fill="var(--muted-text)" opacity="0.6"/>
-    </marker>
+    <linearGradient id="svg4e271b41-card-panel-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.20"/>
+      <stop offset="48%" stop-color="var(--inverse-text)" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="svg4e271b41-card-icon-glow" cx="50%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect width="100%" height="100%" fill="var(--background)" id="CANVAS_BG"/>
-  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svg5ee5080d-universal-edge-vignette)" opacity="0.62"/>
-  <g transform="translate(0, 0)">
-    <!-- Expanding energy rings behind core -->
-    <circle cx="960.0" cy="540" r="190" fill="none" stroke="var(--primary-text)" stroke-width="1" opacity="0.1"/>
-    <circle cx="960.0" cy="540" r="250" fill="none" stroke="var(--primary-text)" stroke-width="1" opacity="0.05"/>
-    <circle cx="960.0" cy="540" r="310" fill="none" stroke="var(--primary-text)" stroke-width="1" stroke-dasharray="2 4" opacity="0.1"/>
-    <!-- Glowing Core -->
-    <circle cx="960.0" cy="540" r="110" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="3" filter="url(#svg5ee5080d-core-glow)"/>
-    <circle cx="960.0" cy="540" r="100" fill="none" stroke="var(--primary-text)" stroke-width="2" stroke-dasharray="6 6"/>
-    <rect id="TITLE_FRAME" x="870.0" y="500" width="180" height="80" fill="none"/>
-    <text id="TITLE" x="960.0" y="569.0" font-size="34" font-weight="900" fill="var(--primary-text)" text-anchor="middle" alignment-baseline="middle" style="font-size: 69px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="69">
-      <tspan x="960.0" dy="0.00px">Agent Security Control Layers</tspan>
-    </text>
-  </g>
-  <g transform="translate(0, 0)">
-    <!-- Defensive Shield Arc -->
-    <path d="M 1026.802226436345 663.0343957726751 L 1050.6601644493255 706.9752514057734 A 190 190 0 0 1 869.3398355506744 706.9752514057734 L 893.1977735636548 663.0343957726751 A 140 140 0 0 0 1026.802226436345 663.0343957726751 Z" fill="var(--panel)" stroke="var(--accent-1)" stroke-width="4" filter="url(#svg5ee5080d-core-glow)"/>
-    <!-- Inner bright trim -->
-    <path d="M 1024.6986829009222 669.7654824322937 L 1042.5465954253145 705.5628568963747 A 185 185 0 0 1 877.4534045746854 705.5628568963746 L 895.3013170990778 669.7654824322937 A 145 145 0 0 0 1024.6986829009222 669.7654824322937 Z" fill="var(--accent-1)" fill-opacity="0.1" stroke="none"/>
-    <!-- Connection Beam -->
-    <line x1="960.0" y1="650.0" x2="960.0" y2="745.0" stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
-    <!-- Shield Node Icon -->
-    <circle cx="960.0" cy="775.0" r="40" fill="var(--icon-pad-bg)" stroke="none" opacity="0.9"/>
-    <circle cx="960.0" cy="775.0" r="32" fill="none" stroke="var(--accent-1)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
-    <circle id="ITEM_1_PAD" cx="960" cy="775" r="40" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
-    <circle id="ITEM_1_PAD_INNER" cx="960" cy="775" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
-    <g id="ITEM_1_ICON" transform="translate(935.0, 750.0)" data-icon-size="50" fill="none" stroke="var(--accent-1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
+  <rect width="100%" height="100%" fill="url(#svg4e271b41-napkin-hatch)"/>
+  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svg4e271b41-universal-edge-vignette)" opacity="0.62"/>
+  <text id="TITLE" x="960.0" y="88.0" font-size="48" font-weight="700" fill="#f1f5f9" text-anchor="middle" style="font-size: 63px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="63" data-text-shrink-ratio="0.913">
+    <tspan x="960.0" dy="0.00px">Adversarial Machine Learning Risks</tspan>
+  </text>
+  <rect id="TITLE_FRAME" x="134" y="25" width="1652" height="70" fill="none"/>
+  <g id="DIAGRAM_MAIN">
+    <rect id="ITEM_1_BG" x="485" y="170" width="480" height="410" rx="16" fill="var(--semantic-risk)" stroke="var(--accent-1)" stroke-width="2" filter="url(#svg4e271b41-shadow)" fill-opacity="0.4"/>
+    <rect x="485" y="170" width="480" height="410" rx="16" fill="url(#svg4e271b41-card-panel-sheen)" opacity="0.88"/>
+    <rect x="485" y="186" width="460" height="12" fill="var(--accent-1)"/>
+    <rect id="ITEM_1_HEAD_FRAME" x="500" y="288" width="450" height="96" fill="none"/>
+    <rect id="ITEM_1_BODY_FRAME" x="500" y="382" width="450" height="168" fill="none"/>
+    <circle id="ITEM_1_PAD" cx="715" cy="231" r="55" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle cx="715" cy="231" r="44" fill="none" stroke="var(--accent-1)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle id="ITEM_1_BADGE" cx="715" cy="231" r="43" fill="var(--accent-1)" stroke="var(--background)" stroke-width="4" fill-opacity="0.35" opacity="0.85" stroke-opacity="0.75"/>
+    <g id="ITEM_1_ICON" transform="translate(682, 198)" data-icon-size="66" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="33.0" cy="33.0" r="26.400000000000002" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <rect id="ITEM_1_HEAD_FRAME" x="800.0" y="810" width="320" height="40" fill="none"/>
-    <rect id="ITEM_1_TEXT_BG" x="752" y="796" width="416" height="242" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-1)" stroke-width="2"/>
-    <text id="ITEM_1_HEAD" x="960.0" y="810.0" font-weight="bold" font-size="24" fill="var(--semantic-risk)" text-anchor="middle" data-bg-id="ITEM_1_TEXT_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-      <tspan x="960.0" dy="0.00px">Credential Scoping</tspan>
+    <text id="ITEM_1_HEAD" x="725.0" y="288.0" font-weight="700" font-size="26" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_1_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="725.0" dy="0.00px">Prompt Injection</tspan>
     </text>
-    <rect id="ITEM_1_BODY_FRAME" x="770" y="900.0" width="380" height="120" fill="none"/>
-    <text id="ITEM_1_BODY" x="960.0" y="900.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_1_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-      <tspan x="960.0" dy="0.00px">Granting narrow access instead</tspan>
-      <tspan x="960.0" dy="26.45px">of full secrets</tspan>
+    <text id="ITEM_1_BODY" x="725.0" y="382.0" font-size="21" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_1_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="725.0" dy="0.00px">Malicious instructions hijack</tspan>
+      <tspan x="725.0" dy="26.45px">the agent behavior</tspan>
     </text>
-  </g>
-  <g transform="translate(0, 0)">
-    <!-- Defensive Shield Arc -->
-    <path d="M 863.6303594028744 641.5524119417203 L 829.2126306181867 677.8211304923346 A 190 190 0 0 1 773.1815675628486 505.375250156492 L 822.3443129410464 514.4870264310994 A 140 140 0 0 0 863.6303594028744 641.5524119417203 Z" fill="var(--panel)" stroke="var(--accent-2)" stroke-width="4" filter="url(#svg5ee5080d-core-glow)"/>
-    <!-- Inner bright trim -->
-    <path d="M 856.5786848726436 641.6318433234784 L 828.0486669064765 669.6682138954725 A 185 185 0 0 1 777.0320652780454 512.655258941022 L 816.592699812522 518.5676353862065 A 145 145 0 0 0 856.5786848726436 641.6318433234784 Z" fill="var(--accent-2)" fill-opacity="0.1" stroke="none"/>
-    <!-- Connection Beam -->
-    <line x1="855.3837832075332" y1="573.9918693812442" x2="765.0334141594934" y2="603.3484838468643" stroke="var(--accent-2)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
-    <!-- Shield Node Icon -->
-    <circle cx="736.5017186706389" cy="612.6189936781127" r="40" fill="var(--icon-pad-bg)" stroke="none" opacity="0.9"/>
-    <circle cx="736.5017186706389" cy="612.6189936781127" r="32" fill="none" stroke="var(--accent-2)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
-    <circle id="ITEM_2_PAD" cx="736.5" cy="612.62" r="40" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
-    <circle id="ITEM_2_PAD_INNER" cx="736.5" cy="612.62" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
-    <g id="ITEM_2_ICON" transform="translate(711.5017186706389, 587.6189936781127)" data-icon-size="50" fill="none" stroke="var(--accent-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
+    <rect id="ITEM_2_BG" x="975" y="170" width="480" height="410" rx="16" fill="var(--semantic-risk)" stroke="var(--accent-2)" stroke-width="2" filter="url(#svg4e271b41-shadow)" fill-opacity="0.4"/>
+    <rect x="975" y="170" width="480" height="410" rx="16" fill="url(#svg4e271b41-card-panel-sheen)" opacity="0.88"/>
+    <rect x="975" y="186" width="460" height="12" fill="var(--accent-2)"/>
+    <rect id="ITEM_2_HEAD_FRAME" x="990" y="288" width="450" height="96" fill="none"/>
+    <rect id="ITEM_2_BODY_FRAME" x="990" y="382" width="450" height="168" fill="none"/>
+    <circle id="ITEM_2_PAD" cx="1205" cy="231" r="55" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle cx="1205" cy="231" r="44" fill="none" stroke="var(--accent-2)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle id="ITEM_2_BADGE" cx="1205" cy="231" r="43" fill="var(--accent-2)" stroke="var(--background)" stroke-width="4" fill-opacity="0.35" opacity="0.85" stroke-opacity="0.75"/>
+    <g id="ITEM_2_ICON" transform="translate(1172, 198)" data-icon-size="66" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="33.0" cy="33.0" r="26.400000000000002" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <rect id="ITEM_2_HEAD_FRAME" x="368.94889285588124" y="578.06984339686" width="320" height="40" fill="none"/>
-    <rect id="ITEM_2_TEXT_BG" x="290.9" y="564.06984339686" width="416.04889285588124" height="242" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-2)" stroke-width="2"/>
-    <text id="ITEM_2_HEAD" x="688.9488928558812" y="578.06984339686" font-weight="bold" font-size="24" fill="var(--semantic-risk)" text-anchor="end" data-bg-id="ITEM_2_TEXT_BG" fill-opacity="1.0" stroke="none" style="font-size: 29px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="29" data-text-shrink-ratio="0.935">
-      <tspan x="688.9488928558812" dy="0.00px">Environment Sandboxing</tspan>
+    <text id="ITEM_2_HEAD" x="1215.0" y="288.0" font-weight="700" font-size="26" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_2_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1215.0" dy="0.00px">Data Poisoning</tspan>
     </text>
-    <rect id="ITEM_2_BODY_FRAME" x="308.9" y="668.06984339686" width="380" height="120" fill="none"/>
-    <text id="ITEM_2_BODY" x="688.9" y="668.06984339686" font-size="16" fill="var(--primary-text)" text-anchor="end" data-bg-id="ITEM_2_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-      <tspan x="688.9" dy="0.00px">Isolating computer use</tspan>
-      <tspan x="688.9" dy="26.45px">within restricted desktops</tspan>
+    <text id="ITEM_2_BODY" x="1215.0" y="382.0" font-size="21" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_2_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1215.0" dy="0.00px">Corrupt training data biases</tspan>
+      <tspan x="1215.0" dy="26.45px">model output</tspan>
     </text>
-  </g>
-  <g transform="translate(0, 0)">
-    <!-- Defensive Shield Arc -->
-    <path d="M 833.6380601910196 479.7284464468387 L 788.5087959735265 458.2028916064239 A 190 190 0 0 1 935.2000234781901 351.625476338976 L 941.7263330891927 401.19771940766657 A 140 140 0 0 0 833.6380601910196 479.7284464468387 Z" fill="var(--panel)" stroke="var(--accent-3)" stroke-width="4" filter="url(#svg5ee5080d-core-glow)"/>
-    <!-- Inner bright trim -->
-    <path d="M 831.3834291891578 473.0464510809201 L 795.902995862029 454.5765065515188 A 185 185 0 0 1 929.4661929157747 357.5371637156122 L 936.0680971502018 396.98858777710143 A 145 145 0 0 0 831.3834291891578 473.0464510809201 Z" fill="var(--accent-3)" fill-opacity="0.1" stroke="none"/>
-    <!-- Connection Beam -->
-    <line x1="895.343622247828" y1="451.0081306187558" x2="839.504023280043" y2="374.15151615313584" stroke="var(--accent-3)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
-    <!-- Shield Node Icon -->
-    <circle cx="821.8704657112688" cy="349.8810063218874" r="40" fill="var(--icon-pad-bg)" stroke="none" opacity="0.9"/>
-    <circle cx="821.8704657112688" cy="349.8810063218874" r="32" fill="none" stroke="var(--accent-3)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
-    <circle id="ITEM_3_PAD" cx="821.87" cy="349.88" r="40" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
-    <circle id="ITEM_3_PAD_INNER" cx="821.87" cy="349.88" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
-    <g id="ITEM_3_ICON" transform="translate(796.8704657112688, 324.8810063218874)" data-icon-size="50" fill="none" stroke="var(--accent-3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
+    <rect id="ITEM_3_BG" x="485" y="600" width="480" height="410" rx="16" fill="var(--semantic-risk)" stroke="var(--accent-3)" stroke-width="2" filter="url(#svg4e271b41-shadow)" fill-opacity="0.4"/>
+    <rect x="485" y="600" width="480" height="410" rx="16" fill="url(#svg4e271b41-card-panel-sheen)" opacity="0.88"/>
+    <rect x="485" y="616" width="460" height="12" fill="var(--accent-3)"/>
+    <rect id="ITEM_3_HEAD_FRAME" x="500" y="718" width="450" height="96" fill="none"/>
+    <rect id="ITEM_3_BODY_FRAME" x="500" y="812" width="450" height="168" fill="none"/>
+    <circle id="ITEM_3_PAD" cx="715" cy="661" r="55" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle cx="715" cy="661" r="44" fill="none" stroke="var(--accent-3)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle id="ITEM_3_BADGE" cx="715" cy="661" r="43" fill="var(--accent-3)" stroke="var(--background)" stroke-width="4" fill-opacity="0.35" opacity="0.85" stroke-opacity="0.75"/>
+    <g id="ITEM_3_ICON" transform="translate(682, 628)" data-icon-size="66" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="33.0" cy="33.0" r="26.400000000000002" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <rect id="ITEM_3_HEAD_FRAME" x="472.4812030966451" y="259.43015660314" width="320" height="40" fill="none"/>
-    <rect id="ITEM_3_TEXT_BG" x="394.5" y="245.43015660314" width="416" height="242" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-3)" stroke-width="2"/>
-    <text id="ITEM_3_HEAD" x="792.4812030966451" y="259.43015660314" font-weight="bold" font-size="24" fill="var(--semantic-risk)" text-anchor="end" data-bg-id="ITEM_3_TEXT_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-      <tspan x="792.4812030966451" dy="0.00px">Data Isolation</tspan>
+    <text id="ITEM_3_HEAD" x="725.0" y="718.0" font-weight="700" font-size="26" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_3_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="725.0" dy="0.00px">Malicious APIs</tspan>
     </text>
-    <rect id="ITEM_3_BODY_FRAME" x="412.5" y="349.43015660314" width="380" height="120" fill="none"/>
-    <text id="ITEM_3_BODY" x="792.5" y="349.43015660314" font-size="16" fill="var(--primary-text)" text-anchor="end" data-bg-id="ITEM_3_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-      <tspan x="792.5" dy="0.00px">Treating untrusted web content</tspan>
-      <tspan x="792.5" dy="26.45px">as raw data</tspan>
+    <text id="ITEM_3_BODY" x="725.0" y="812.0" font-size="21" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_3_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="725.0" dy="0.00px">External tool responses contain</tspan>
+      <tspan x="725.0" dy="26.45px">hostile commands</tspan>
     </text>
-  </g>
-  <g transform="translate(0, 0)">
-    <!-- Defensive Shield Arc -->
-    <path d="M 978.2736669108072 401.19771940766657 L 984.7999765218098 351.625476338976 A 190 190 0 0 1 1131.4912040264735 458.2028916064239 L 1086.3619398089804 479.7284464468387 A 140 140 0 0 0 978.2736669108072 401.19771940766657 Z" fill="var(--panel)" stroke="var(--accent-4)" stroke-width="4" filter="url(#svg5ee5080d-core-glow)"/>
-    <!-- Inner bright trim -->
-    <path d="M 983.9319028497982 396.98858777710143 L 990.5338070842254 357.5371637156122 A 185 185 0 0 1 1124.097004137971 454.5765065515188 L 1088.6165708108422 473.0464510809201 A 145 145 0 0 0 983.9319028497982 396.98858777710143 Z" fill="var(--accent-4)" fill-opacity="0.1" stroke="none"/>
-    <!-- Connection Beam -->
-    <line x1="1024.656377752172" y1="451.0081306187558" x2="1080.4959767199568" y2="374.15151615313573" stroke="var(--accent-4)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
-    <!-- Shield Node Icon -->
-    <circle cx="1098.129534288731" cy="349.8810063218873" r="40" fill="var(--icon-pad-bg)" stroke="none" opacity="0.9"/>
-    <circle cx="1098.129534288731" cy="349.8810063218873" r="32" fill="none" stroke="var(--accent-4)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
-    <circle id="ITEM_4_PAD" cx="1098.13" cy="349.88" r="40" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
-    <circle id="ITEM_4_PAD_INNER" cx="1098.13" cy="349.88" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
-    <g id="ITEM_4_ICON" transform="translate(1073.129534288731, 324.8810063218873)" data-icon-size="50" fill="none" stroke="var(--accent-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
+    <rect id="ITEM_4_BG" x="975" y="600" width="480" height="410" rx="16" fill="var(--semantic-risk)" stroke="var(--accent-4)" stroke-width="2" filter="url(#svg4e271b41-shadow)" fill-opacity="0.4"/>
+    <rect x="975" y="600" width="480" height="410" rx="16" fill="url(#svg4e271b41-card-panel-sheen)" opacity="0.88"/>
+    <rect x="975" y="616" width="460" height="12" fill="var(--accent-4)"/>
+    <rect id="ITEM_4_HEAD_FRAME" x="990" y="718" width="450" height="96" fill="none"/>
+    <rect id="ITEM_4_BODY_FRAME" x="990" y="812" width="450" height="168" fill="none"/>
+    <circle id="ITEM_4_PAD" cx="1205" cy="661" r="55" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle cx="1205" cy="661" r="44" fill="none" stroke="var(--accent-4)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle id="ITEM_4_BADGE" cx="1205" cy="661" r="43" fill="var(--accent-4)" stroke="var(--background)" stroke-width="4" fill-opacity="0.35" opacity="0.85" stroke-opacity="0.75"/>
+    <g id="ITEM_4_ICON" transform="translate(1172, 628)" data-icon-size="66" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="33.0" cy="33.0" r="26.400000000000002" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <rect id="ITEM_4_HEAD_FRAME" x="1127.5187969033548" y="259.43015660313995" width="320" height="40" fill="none"/>
-    <rect id="ITEM_4_TEXT_BG" x="1109.5" y="245.43015660313995" width="416" height="242" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-4)" stroke-width="2"/>
-    <text id="ITEM_4_HEAD" x="1127.5187969033548" y="259.43015660313995" font-weight="bold" font-size="24" fill="var(--semantic-risk)" text-anchor="start" data-bg-id="ITEM_4_TEXT_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-      <tspan x="1127.5187969033548" dy="0.00px">Audit Logging</tspan>
+    <text id="ITEM_4_HEAD" x="1215.0" y="718.0" font-weight="700" font-size="26" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_4_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1215.0" dy="0.00px">Model Extraction</tspan>
     </text>
-    <rect id="ITEM_4_BODY_FRAME" x="1127.5" y="349.43015660313995" width="380" height="120" fill="none"/>
-    <text id="ITEM_4_BODY" x="1127.5" y="349.43015660313995" font-size="16" fill="var(--primary-text)" text-anchor="start" data-bg-id="ITEM_4_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-      <tspan x="1127.5" dy="0.00px">Recording every prompt</tspan>
-      <tspan x="1127.5" dy="26.45px">and tool call made</tspan>
-    </text>
-  </g>
-  <g transform="translate(0, 0)">
-    <!-- Defensive Shield Arc -->
-    <path d="M 1097.6556870589536 514.4870264310993 L 1146.8184324371514 505.3752501564919 A 190 190 0 0 1 1090.7873693818133 677.8211304923346 L 1056.3696405971255 641.5524119417203 A 140 140 0 0 0 1097.6556870589536 514.4870264310993 Z" fill="var(--panel)" stroke="var(--accent-5)" stroke-width="4" filter="url(#svg5ee5080d-core-glow)"/>
-    <!-- Inner bright trim -->
-    <path d="M 1103.4073001874779 518.5676353862065 L 1142.9679347219546 512.6552589410221 A 185 185 0 0 1 1091.9513330935235 669.6682138954725 L 1063.4213151273564 641.6318433234784 A 145 145 0 0 0 1103.4073001874779 518.5676353862065 Z" fill="var(--accent-5)" fill-opacity="0.1" stroke="none"/>
-    <!-- Connection Beam -->
-    <line x1="1064.616216792467" y1="573.9918693812442" x2="1154.9665858405065" y2="603.3484838468643" stroke="var(--accent-5)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
-    <!-- Shield Node Icon -->
-    <circle cx="1183.4982813293611" cy="612.6189936781127" r="40" fill="var(--icon-pad-bg)" stroke="none" opacity="0.9"/>
-    <circle cx="1183.4982813293611" cy="612.6189936781127" r="32" fill="none" stroke="var(--accent-5)" stroke-width="3" stroke-dasharray="6 4" display="none" data-suppressed-decoration="redundant-badge-ring"/>
-    <circle id="ITEM_5_PAD" cx="1183.5" cy="612.62" r="40" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
-    <circle id="ITEM_5_PAD_INNER" cx="1183.5" cy="612.62" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
-    <g id="ITEM_5_ICON" transform="translate(1158.4982813293611, 587.6189936781127)" data-icon-size="50" fill="none" stroke="var(--accent-5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
-    </g>
-    <rect id="ITEM_5_HEAD_FRAME" x="1231.0511071441188" y="578.06984339686" width="320" height="40" fill="none"/>
-    <rect id="ITEM_5_TEXT_BG" x="1213.0511071441188" y="564.06984339686" width="416.0488928558812" height="242" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-5)" stroke-width="2"/>
-    <text id="ITEM_5_HEAD" x="1231.0511071441188" y="578.06984339686" font-weight="bold" font-size="24" fill="var(--semantic-risk)" text-anchor="start" data-bg-id="ITEM_5_TEXT_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-      <tspan x="1231.0511071441188" dy="0.00px">Approval Gates</tspan>
-    </text>
-    <rect id="ITEM_5_BODY_FRAME" x="1231.1" y="668.06984339686" width="380" height="120" fill="none"/>
-    <text id="ITEM_5_BODY" x="1231.1" y="668.06984339686" font-size="16" fill="var(--primary-text)" text-anchor="start" data-bg-id="ITEM_5_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-      <tspan x="1231.1" dy="0.00px">Requiring human consent</tspan>
-      <tspan x="1231.1" dy="26.45px">for consequential actions</tspan>
+    <text id="ITEM_4_BODY" x="1215.0" y="812.0" font-size="21" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_4_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1215.0" dy="0.00px">Attackers steal weights or logic</tspan>
+      <tspan x="1215.0" dy="26.45px">from models</tspan>
     </text>
   </g>
   <text id="SOURCE_NOTE" x="134.0" y="1058.0" fill="var(--muted-text)" opacity="1" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">

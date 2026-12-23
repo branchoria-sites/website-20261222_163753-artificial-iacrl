@@ -4,19 +4,19 @@
   "pages": {
     "Artificial_intelligence_agents_cap_64db3f": {
       "permalink": "/artificial-intelligence-agents/",
-      "title": "AI Agents Do Real Work, but Can You Trust Them?"
+      "title": "What AI Agents Can Do, and Where They Still Fail"
     },
-    "Artificial_intelligence_agents_cap_64db3f_agent_tool_security_b6672f": {
-      "permalink": "/how-do-you-keep-tool-using-ai-agents/",
-      "title": "How Do You Keep Tool Using AI Agents Secure?"
+    "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23": {
+      "permalink": "/why-ai-agents-pass-benchmarks-and-still/",
+      "title": "Why AI Agents Pass Benchmarks and Still Fail the Job"
+    },
+    "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5": {
+      "permalink": "/can-ai-agents-be-trusted-with-real/",
+      "title": "Can AI Agents Be Trusted with Real Passwords and Permissions?"
     },
     "Artificial_intelligence_agents_cap_64db3f_index": {
       "permalink": "/artificial-intelligence-agents-capabilities-reliab/contents/",
       "title": "Artificial intelligence agents capabilities reliab: All Topics"
-    },
-    "Artificial_intelligence_agents_cap_64db3f_long_horizon_reliability_caebf9": {
-      "permalink": "/why-ai-agents-fail-on-long-multi-step/",
-      "title": "Why AI Agents Fail on Long Multi Step Tasks"
     }
   },
   "records": []

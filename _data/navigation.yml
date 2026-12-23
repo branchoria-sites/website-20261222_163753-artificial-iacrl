@@ -1,14 +1,14 @@
 sidebar_generated:
 - title: Artificial intelligence agents...
-  title_full: AI Agents Do Real Work, but Can You Trust Them?
+  title_full: What AI Agents Can Do, and Where They Still Fail
   url: /artificial-intelligence-agents/
   children:
-  - title: How Do You Keep Tool Using AI Agents Secure?
-    title_full: How Do You Keep Tool-Using AI Agents Secure? | AI Agent Limits
-    url: /how-do-you-keep-tool-using-ai-agents/
-  - title: Why AI Agents Fail on Long Multi Step Tasks
-    title_full: Why AI Agents Fail on Long Multi-Step Tasks | AI Agent Limits
-    url: /why-ai-agents-fail-on-long-multi-step/
+  - title: Agent Reliability
+    title_full: Why AI Agents Pass Benchmarks and Still Fail the Job
+    url: /why-ai-agents-pass-benchmarks-and-still/
+  - title: Agent Security
+    title_full: Can AI Agents Be Trusted with Real Passwords and Permissions?
+    url: /can-ai-agents-be-trusted-with-real/
   - title: All Topics
-    title_full: 'Artificial intelligence agents capabilities reliab: All Topics | AI Agent Limits'
+    title_full: 'Artificial intelligence agents capabilities reliab: All Topics | AI Agents'
     url: /artificial-intelligence-agents-capabilities-reliab/contents/

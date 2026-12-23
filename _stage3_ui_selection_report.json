@@ -23,8 +23,8 @@
       "0": 1,
       "1": 2
     },
-    "p90_card_title_length": 44,
-    "p90_page_title_length": 47,
+    "p90_card_title_length": 16,
+    "p90_page_title_length": 48,
     "root_density_tier": "sparse",
     "top_branch_density_counts": {
       "sparse": 1,
@@ -33,11 +33,11 @@
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 44,
+    "p90_title_length": 16,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "AI Agents Do Real Work, but Can You Trust Them?"
+      "What AI Agents Can Do, and Where They Still Fail"
     ]
   },
   "selected": {

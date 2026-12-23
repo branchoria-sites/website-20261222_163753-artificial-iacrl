@@ -10,8 +10,7 @@ page_heading_title: 'Artificial intelligence agents capabilities reliab: All Top
 nav_short_title: All Topics
 permalink: /artificial-intelligence-agents-capabilities-reliab/contents/
 description: Guide to sub-topic pages of Artificial intelligence agents capabilities
-  reliab, covering How Do You Keep Tool Using AI Agents Secure? and Why AI Agents
-  Fail on Long Multi Step Tasks.
+  reliab, covering Agent Reliability and Agent Security.
 breadcrumb_title: 'Artificial intelligence agents capabilities reliab: All Topics'
 date: '2026'
 media_optional: true
@@ -27,15 +26,15 @@ parent_nav_short_title: Artificial intelligence agents capabilities reliab
 parent_permalink: /artificial-intelligence-agents/
 seo_title: 'Artificial intelligence agents capabilities reliab: All'
 header:
-  og_image: /assets/images/Artificial_intelligence_agents_cap_64db3f-overview-social-fbe1ef23ca.jpg
-social_image_alt: Preview card for "AI Agents Do Real Work, but Can You Trust Them?",
-  with A glass-walled research room with a laptop displaying a branching task plan,
-  a small robotic arm on the desk, and a beside the title.
+  og_image: /assets/images/Artificial_intelligence_agents_cap_64db3f-overview-social-f18ff398ff.jpg
+social_image_alt: Preview card for "What AI Agents Can Do, and Where They Still Fail",
+  with A desktop robot arm on a workbench extends toward a small component while an
+  engineer's hand rests on a red stop beside the title.
 ---
 
 ## Explore Topics in Artificial intelligence agents capabilities reliab
 
 The following pages expand on the main [Artificial intelligence agents capabilities reliab]({{ '/artificial-intelligence-agents/' | relative_url }}) page and cover its key branches in.
 
-- [How Do You Keep Tool Using AI Agents Secure?]({{ '/how-do-you-keep-tool-using-ai-agents/' | relative_url }})
-- [Why AI Agents Fail on Long Multi Step Tasks]({{ '/why-ai-agents-fail-on-long-multi-step/' | relative_url }})
+- [Agent Reliability]({{ '/why-ai-agents-pass-benchmarks-and-still/' | relative_url }})
+- [Agent Security]({{ '/can-ai-agents-be-trusted-with-real/' | relative_url }})

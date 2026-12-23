@@ -391,7 +391,37 @@
               </div>
             </header>
             {% endunless %}
-            <details class="mobile-page-tools" id="mobile-page-tools" data-mobile-page-tools{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+            {% comment %} CLS: page-article.js switches the outline to its final
+               flat-card layout and toggles the bulk-action buttons once it
+               runs. Compute the same state here so the server-rendered outline
+               is already at its final height on first paint (the deferred
+               script only binds behaviour, it does not resize the rail).
+               The level is stringified because YAML may hand Liquid either an
+               integer or a string for `level`. {% endcomment %}
+            {% assign toc_has_items = false %}
+            {% if page.toc_items and page.toc_items.size > 0 %}
+            {% assign toc_has_items = true %}
+            {% endif %}
+            {% assign toc_has_nested = false %}
+            {% for toc_item in page.toc_items %}
+              {% assign toc_level_text = toc_item.level | append: '' %}
+              {% if toc_level_text == '3' or toc_level_text == '4' %}
+                {% assign toc_has_nested = true %}
+              {% endif %}
+            {% endfor %}
+            {% assign show_toc_top_actions = false %}
+            {% if toc_has_nested and page.toc_items.size > 10 %}
+            {% assign show_toc_top_actions = true %}
+            {% endif %}
+            {% assign toc_nav_class = 'page-toc' %}
+            {% assign toc_mobile_nav_class = 'page-toc mobile-page-toc' %}
+            {% assign toc_mode_attr = '' %}
+            {% if toc_has_items %}
+            {% assign toc_nav_class = 'page-toc page-toc-flat' %}
+            {% assign toc_mobile_nav_class = 'page-toc mobile-page-toc page-toc-flat' %}
+            {% assign toc_mode_attr = 'data-page-toc-mode="flat"' %}
+            {% endif %}
+            <details class="mobile-page-tools" id="mobile-page-tools" data-mobile-page-tools{% unless toc_has_items %} hidden{% endunless %}>
               <summary class="mobile-page-tools-summary">
                 <span class="mobile-page-tools-title">{{ ui.page_outline | default: 'Page outline' }}</span>
                 <span class="mobile-page-tools-hint">{{ ui.jump_by_section | default: 'Jump by section' }}</span>
@@ -402,11 +432,11 @@
                   <button class="sidebar-tree-btn page-tools-close" type="button" data-mobile-page-tools-close aria-label="{{ ui.close_page_outline_panel | default: 'Close page outline panel' | escape }}">{{ ui.close | default: 'Close' }}</button>
                 </div>
                 <div class="page-tools-shell">
-                  <div class="page-toc-actions page-toc-actions-top mobile-page-toc-actions" data-page-toc-actions-top{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+                  <div class="page-toc-actions page-toc-actions-top mobile-page-toc-actions" data-page-toc-actions-top{% unless show_toc_top_actions %} hidden{% endunless %}>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                   </div>
-                  <nav class="page-toc mobile-page-toc" data-mobile-page-toc aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
+                  <nav class="{{ toc_mobile_nav_class }}" data-mobile-page-toc {{ toc_mode_attr }} aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
                     <ul>{% endif %}
                       <li class="page-toc-item toc-depth-{{ toc_item.level }}">
                         <div class="page-toc-row">
@@ -420,7 +450,7 @@
                       </li>
                     {% endfor %}{% if page.toc_items.size > 0 %}</ul>{% endif %}
                   </nav>
-                  <div class="page-toc-actions mobile-page-toc-actions">
+                  <div class="page-toc-actions mobile-page-toc-actions"{% unless toc_has_nested %} hidden{% endunless %}>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                   </div>
@@ -603,11 +633,11 @@
                 <button class="sidebar-tree-btn sidebar-hide-btn page-tools-close" type="button" data-sidebar-hide="left" aria-label="{{ ui.close_page_outline_panel | default: 'Close page outline panel' | escape }}">{{ ui.close | default: 'Close' }}</button>
               </div>
               <div class="page-tools-shell">
-                <div class="page-toc-actions page-toc-actions-top" data-page-toc-actions-top{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+                <div class="page-toc-actions page-toc-actions-top" data-page-toc-actions-top{% unless show_toc_top_actions %} hidden{% endunless %}>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                 </div>
-                <nav class="page-toc" data-page-toc aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
+                <nav class="{{ toc_nav_class }}" data-page-toc {{ toc_mode_attr }} aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
                   <ul>{% endif %}
                     <li class="page-toc-item toc-depth-{{ toc_item.level }}">
                       <div class="page-toc-row">
@@ -621,7 +651,7 @@
                     </li>
                   {% endfor %}{% if page.toc_items.size > 0 %}</ul>{% endif %}
                 </nav>
-                <div class="page-toc-actions">
+                <div class="page-toc-actions"{% unless toc_has_nested %} hidden{% endunless %}>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                 </div>
