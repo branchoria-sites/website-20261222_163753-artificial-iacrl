@@ -15329,6 +15329,42 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
 
   }
 
+@media (max-width: 1080px) {
+  /* Infographic legibility floor. Generator infographics size their labels against
+     the native viewBox, so shrinking the canvas into a narrow column multiplies the
+     text away: measured in Chrome on the shipped sheet, the smallest painted label
+     was 4.22px at 390px and 8.88px at 768px, against the 11.0px
+     readability_constants.MIN_READABLE_RENDERED_PX that the static SVG QA gate
+     grades. The figure -- never the page -- becomes the horizontal scroll container
+     and the render keeps a 64rem floor (= NARROW_SERVED_FIGURE_COLUMN_PX), so the
+     narrowest 21-unit label paints 21 * 1024 / 1920 = 11.2px. Above 1080px the
+     served column already clears the floor and the desktop shrink-to-fit policy stays
+     authoritative. Scoped to the production filename contract
+     "-Illustration-N[-dark|-light].svg", which every theme variant carries in src, so
+     non-infographic article SVGs keep shrink-to-fit and their badge path is
+     untouched. Subject compounds repeat that contract to match the CLS
+     reservation's weight, and this block follows it in the sheet; they carry no ` i`
+     flag because a space inside the brackets breaks the ancestor-prefix pairing that
+     stage3_small_phone_overflow requires before it excuses a wide box. */
+  body.page-article .article-body > figure:has(img[src*="-Illustration-"]),
+  body.page-article .article-body > p:has(img[src*="-Illustration-"]),
+  body.page-article .page-media-action-shell-direct:has(img[src*="-Illustration-"]) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-article .article-body > figure:has(img[src*="-Illustration-"]) img[src*="-Illustration-"],
+  body.page-article .article-body > p:has(img[src*="-Illustration-"]) img[src*="-Illustration-"],
+  body.page-article .page-media-action-shell-direct:has(img[src*="-Illustration-"]) img[src*="-Illustration-"] {
+    width: 100%;
+    min-width: 64rem;
+    max-width: none;
+    max-height: none;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
 @media (min-width: 981px) {
   body.page-home .article-body > .home-hero,
   body.page-home .article-body > .home-jump-links,

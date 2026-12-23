@@ -4,9 +4,9 @@
     "id": "freecode-20261223-regen-ai-agents",
     "identity_source": "legacy_job_id",
     "network": "unassigned",
-    "title": "AI Agents",
+    "title": "AI Agent Limits",
     "canonical_url": "https://ai-agents.branchoria.com",
-    "description": "Practical guides on AI Agents, organized for fast browsing and comparison.",
+    "description": "Practical guides on AI Agent Limits, organized for fast browsing and comparison.",
     "primary_focus_id": "ai",
     "focus_ids": [
       "ai",
@@ -15,9 +15,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-1d0a6e525fdd2008ebf2",
+  "release_id": "release-912c31e43669a116ea52",
   "previous_release_id": "",
-  "generated_at": "2026-12-23T09:46:47Z",
+  "generated_at": "2026-12-23T22:53:12Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -25,8 +25,8 @@
       "logical_id": "artificial-intelligence-agents-cap-64db3f",
       "identity_source": "article_manifest",
       "canonical_url": "https://ai-agents.branchoria.com/artificial-intelligence-agents/",
-      "title": "What AI Agents Can Do, and Where They Still Fail",
-      "summary": "Artificial intelligence agents are systems that pursue a goal over several steps by combining a model or policy with memory, tools and an environment in which to act. That combination produces real capability: agents can decompose tasks, retrieve information, call APIs, write and test code, or respond to sensor data in physical settings.",
+      "title": "AI Agents Can Act, But Can They Be Trusted?",
+      "summary": "AI agents are software systems that use a language model or learned policy to plan, remember, call tools and act over multiple steps. They can already help with bounded work such as code assistance, structured workflow automation, research support and controlled robot demonstrations, but a successful demonstration is not the same as dependable operation.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -40,42 +40,17 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:6fa5b1f3ea3adca5d64451193ffc3f15ca116bb22cf082d0a31c418420d4da0b",
+      "content_fingerprint": "sha256:dae0c1e48298f6d50a29cd34496e9d6f94b0addf8669e7c0b66d92a739b7a2b5",
       "reconciliation_fingerprint": "sha256:8ac7c19bde93e07f03fec28cf9ff589db4a1bf62bfe0613331eaa1c17e91aebf",
-      "updated_at": "2026-12-23T09:46:29Z"
+      "updated_at": "2026-12-23T22:52:46Z"
     },
     {
-      "id": "freecode-20261223-regen-ai-agents:page:36623da5cc548d48dbab19cb",
-      "logical_id": "artificial-intelligence-agents-cap-64db3f-agent-reliability-evaluation-c8dc23",
+      "id": "freecode-20261223-regen-ai-agents:page:31c799bc0c0167ef92931f4c",
+      "logical_id": "artificial-intelligence-agents-cap-64db3f-ai-agent-tool-security-2e420e",
       "identity_source": "article_manifest",
-      "canonical_url": "https://ai-agents.branchoria.com/why-ai-agents-pass-benchmarks-and-still/",
-      "title": "Agent Reliability",
-      "summary": "Headline benchmark scores say little about whether an agent repeats its success, recovers from errors, or fails in a way you can survive.",
-      "hierarchy": {
-        "level": 2,
-        "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
-      },
-      "tags": [
-        "artificial-intelligence-agents-capabilities-reliab",
-        "agent-reliability"
-      ],
-      "entities": [],
-      "entity_ids": [],
-      "collection_ids": [],
-      "time_periods": [],
-      "topic_ids": [],
-      "geography_ids": [],
-      "content_fingerprint": "sha256:fcb7f3e4efaf96c2f659f99e5d10b1b72e7f2d725d5263631ab04506230ddaf4",
-      "reconciliation_fingerprint": "sha256:d64ab7a8c43dca44e01851be0b6a945e2097a57986ac1025e9bf182c38ee4226",
-      "updated_at": "2026-12-23T09:46:43Z"
-    },
-    {
-      "id": "freecode-20261223-regen-ai-agents:page:53a41621261a1afdeae22431",
-      "logical_id": "artificial-intelligence-agents-cap-64db3f-agent-security-permissions-273fa5",
-      "identity_source": "article_manifest",
-      "canonical_url": "https://ai-agents.branchoria.com/can-ai-agents-be-trusted-with-real/",
+      "canonical_url": "https://ai-agents.branchoria.com/when-ai-agents-use-tools-who-controls/",
       "title": "Agent Security",
-      "summary": "An agent that can read files and call tools can be tricked into leaking data, so its permissions matter as much as its model.",
+      "summary": "Giving an AI agent tools and credentials creates a security problem that cannot be solved by better prompts alone.",
       "hierarchy": {
         "level": 2,
         "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
@@ -90,9 +65,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:b8872a840b090301b5e3b3f7d1bc587faad7ecc8666e0ccf9d405f2904ce4585",
-      "reconciliation_fingerprint": "sha256:69df2a27e2b16d7f433f35ef59cd3e6bfa648565d6c3e3bbcd58f7982d19df00",
-      "updated_at": "2026-12-23T09:46:38Z"
+      "content_fingerprint": "sha256:7c34a57e20eda2840186add077269fbe149029f7fe47c2706a7474ad499a26f8",
+      "reconciliation_fingerprint": "sha256:54187062e1c057cc21d17ff4d2d3a2f49dee6e2a19e587b3e2822208b99158f7",
+      "updated_at": "2026-12-23T22:52:52Z"
     },
     {
       "id": "freecode-20261223-regen-ai-agents:page:24add11bbc2d0ebeea7c1b88",
@@ -100,7 +75,7 @@
       "identity_source": "generated_parent_logical_id",
       "canonical_url": "https://ai-agents.branchoria.com/artificial-intelligence-agents-capabilities-reliab/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Artificial intelligence agents capabilities reliab, covering Agent Reliability and Agent Security.",
+      "summary": "Guide to sub-topic pages of Artificial intelligence agents capabilities reliab, covering Agent Security and Long Horizon Reliability.",
       "hierarchy": {
         "level": 2,
         "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
@@ -112,9 +87,34 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:938cc14dc4b8dbc4a21b127bb7d65108a1c232f074d1ea2722ef4ff4a3885b20",
+      "content_fingerprint": "sha256:888331f5dc0f0ab622df32d29affe283fe08c0230d5957370dc10c736e3e7b09",
       "reconciliation_fingerprint": "sha256:2df6aeae2fd81a819416e653574b3b1872aadb6e543c932d189add909e05a987",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-23T22:52:24Z"
+    },
+    {
+      "id": "freecode-20261223-regen-ai-agents:page:98a780231ccf7e21e62c5f24",
+      "logical_id": "artificial-intelligence-agents-cap-64db3f-long-horizon-agent-reliability-2b16ba",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://ai-agents.branchoria.com/why-ai-agents-break-down-over-long-tasks/",
+      "title": "Long Horizon Reliability",
+      "summary": "An agent that is right at nearly every step can still fail most long tasks once small mistakes compound and tasks drift.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261223-regen-ai-agents:page:e70e5b548e8db0009c3659e7"
+      },
+      "tags": [
+        "artificial-intelligence-agents-capabilities-reliab",
+        "long-horizon-reliability"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a44d76d0c6d2ef743605754078967deb85e8539516123fc862c3f1afb20c03ee",
+      "reconciliation_fingerprint": "sha256:fd88afe516ed2c8f609d22ae6e26cf156ee07ee6592fb5fc387ae0b6b5508d94",
+      "updated_at": "2026-12-23T22:53:09Z"
     }
   ]
 }

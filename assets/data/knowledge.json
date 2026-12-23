@@ -5,38 +5,50 @@
  "pages": [
   {
    "url": "/artificial-intelligence-agents/",
-   "title": "What AI Agents Can Do, and Where They Still Fail",
-   "description": "Artificial intelligence agents are systems that pursue a goal over several steps by combining a model or policy with memory, tools and an environment...",
-   "word_count": 1998,
-   "section_count": 8,
+   "title": "AI Agents Can Act, But Can They Be Trusted?",
+   "description": "AI agents are software systems that use a language model or learned policy to plan, remember, call tools and act over multiple steps.",
+   "word_count": 1995,
+   "section_count": 11,
    "sections": [
     {
      "level": 2,
-     "text": "What counts as an agent—and what it does not"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "Where agents add capability: planning, tools and memory"
+     "text": "What counts as an AI agent—and what does not"
     },
     {
      "level": 2,
-     "text": "Reliability is not benchmark accuracy"
+     "text": "Capabilities that are real—but narrower than the pitch"
     },
     {
      "level": 2,
-     "text": "Hallucination and grounding: coherent is not correct"
+     "text": "Reliability fails at the level of the whole task"
     },
     {
      "level": 2,
-     "text": "Security: the environment is part of the agent"
+     "text": "Fluent output is not the same as grounded action"
     },
     {
      "level": 2,
-     "text": "Oversight, control and contested risks"
+     "text": "Tool access turns untrusted content into a security risk"
     },
     {
      "level": 2,
-     "text": "A practical test for agent claims"
+     "text": "Oversight, alignment and governance are still catching up"
+    },
+    {
+     "level": 2,
+     "text": "Labour and economic effects: plausible, uneven and unsettled"
+    },
+    {
+     "level": 2,
+     "text": "How to judge an agent claim before deploying it"
+    },
+    {
+     "level": 2,
+     "text": "The defensible near-term model is supervised delegation"
     },
     {
      "level": 2,
@@ -46,19 +58,19 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "reported_fact": 8,
-    "statement": 76,
-    "inference": 7,
-    "speculation": 4,
+    "statement": 78,
+    "inference": 5,
+    "speculation": 2,
+    "reported_fact": 2,
     "disputed": 1
    }
   },
   {
-   "url": "/why-ai-agents-pass-benchmarks-and-still/",
-   "title": "Why AI Agents Pass Benchmarks and Still Fail the Job",
-   "description": "Headline benchmark scores say little about whether an agent repeats its success, recovers from errors, or fails in a way you can survive.",
-   "word_count": 1882,
-   "section_count": 9,
+   "url": "/when-ai-agents-use-tools-who-controls/",
+   "title": "When AI Agents Use Tools, Who Controls the Damage?",
+   "description": "Giving an AI agent tools and credentials creates a security problem that cannot be solved by better prompts alone.",
+   "word_count": 2221,
+   "section_count": 8,
    "sections": [
     {
      "level": 2,
@@ -66,31 +78,27 @@
     },
     {
      "level": 2,
-     "text": "The shortest reliability test: seven steps"
+     "text": "The controls to put in place first"
     },
     {
      "level": 2,
-     "text": "Why long tasks fail when each step looks good"
+     "text": "Why tool access makes prompt injection worse"
     },
     {
      "level": 2,
-     "text": "What reliability actually measures"
+     "text": "Permission design: the blast radius matters more than the prompt"
     },
     {
      "level": 2,
-     "text": "How to design a measurement that resembles the job"
+     "text": "Approval gates and sandboxing: useful, but only under conditions"
     },
     {
      "level": 2,
-     "text": "Pitfalls that make agents look more reliable than they are"
+     "text": "Logging, oversight and incident recovery"
     },
     {
      "level": 2,
-     "text": "Troubleshooting a long task that keeps failing"
-    },
-    {
-     "level": 2,
-     "text": "What the evidence supports—and what is still contested"
+     "text": "Common traps that make agents look safer than they are"
     },
     {
      "level": 2,
@@ -100,17 +108,19 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 69,
-    "inference": 8,
-    "reported_fact": 9
+    "statement": 77,
+    "reported_fact": 7,
+    "inference": 2,
+    "speculation": 2,
+    "disputed": 1
    }
   },
   {
-   "url": "/can-ai-agents-be-trusted-with-real/",
-   "title": "Can AI Agents Be Trusted with Real Passwords and Permissions?",
-   "description": "An agent that can read files and call tools can be tricked into leaking data, so its permissions matter as much as its model.",
-   "word_count": 2405,
-   "section_count": 9,
+   "url": "/why-ai-agents-break-down-over-long-tasks/",
+   "title": "Why AI Agents Break Down Over Long Tasks",
+   "description": "An agent that is right at nearly every step can still fail most long tasks once small mistakes compound and tasks drift.",
+   "word_count": 1516,
+   "section_count": 7,
    "sections": [
     {
      "level": 2,
@@ -118,31 +128,23 @@
     },
     {
      "level": 2,
-     "text": "How prompt injection hijacks a helpful agent"
+     "text": "The shortest reliable path: bound the task, then the errors"
     },
     {
      "level": 2,
-     "text": "Scoped permissions and sandboxing: giving agents less authority"
+     "text": "The compounding-error arithmetic"
     },
     {
      "level": 2,
-     "text": "Human oversight is a weak link, not a guarantee"
-    },
-    {
-     "level": 3,
-     "text": "Why the Meta leak is an oversight failure"
+     "text": "Where long tasks break: memory, planning and recovery"
     },
     {
      "level": 2,
-     "text": "What layered defences can and cannot do"
+     "text": "How to evaluate and bound long-horizon reliability"
     },
     {
      "level": 2,
-     "text": "Contested claims and thin evidence"
-    },
-    {
-     "level": 2,
-     "text": "A practical checklist before giving an agent real credentials"
+     "text": "Pitfalls that make long-horizon demonstrations look stronger than they are"
     },
     {
      "level": 2,
@@ -152,10 +154,11 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 99,
-    "inference": 4,
-    "reported_fact": 7,
-    "disputed": 4
+    "statement": 65,
+    "reported_fact": 1,
+    "inference": 5,
+    "speculation": 2,
+    "disputed": 1
    }
   }
  ],
@@ -163,16 +166,171 @@
  "claims": [
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "Classical AI gives a deliberately broad definition: an agent is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators .",
-   "modality": "reported_fact",
+   "text": "AI agents are software systems that use a language model or learned policy to plan, remember, call tools and act over multiple steps .",
+   "modality": "statement",
    "markers": [
-    1
+    1,
+    2,
+    3,
+    4
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "Textbook treatments use this perception–action frame to organise planning, learning and decision-making .",
+   "text": "They can already help with bounded work such as code assistance, structured workflow automation, research support and controlled robot demonstrations , but a successful demonstration is not the same as dependable operation.",
+   "modality": "statement",
+   "markers": [
+    7,
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Agents still fail in practice despite rising benchmark scores , errors compound over long tasks , and tool access turns ordinary external content into a potential security problem .",
+   "modality": "statement",
+   "markers": [
+    11,
+    13,
+    17,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "In classical artificial intelligence (AI), an agent is anything that perceives an environment and acts on it; AI is the broader study of systems that perceive, reason and act .",
+   "modality": "statement",
+   "markers": [
+    1,
+    23,
+    24
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "A modern large language model (LLM) agent usually adds a software loop around the model: the system interprets a goal, plans, stores state, calls tools, observes the result and repeats until it stops .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Reactive systems map observations directly to actions; deliberative systems plan before acting; hierarchical systems divide goals into sub-tasks; and multi-agent systems coordinate several actors .",
+   "modality": "statement",
+   "markers": [
+    4,
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Reinforcement learning can train control policies, while LLM agents typically use a language model as planner and controller .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Every added layer creates capability and a new failure surface: the plan can be wrong, memory can be stale or poisoned, a tool can fail, and collaboration can amplify a mistaken premise .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "A workflow with one approved tool call, a coding assistant that edits files under review, and a computer-use agent that acts for hours are all described as “agentic”, but they carry different risks and require different evidence .",
+   "modality": "statement",
+   "markers": [
+    12,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Claims about agents are only meaningful when they specify the tools, permissions, time horizon, environment and stopping rules .",
+   "modality": "inference",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "The most credible current use cases are bounded workflows with explicit goals, constrained tools and a way to verify the result .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "In software development, LLM-based systems can draft code, detect or repair bugs, generate tests and translate natural-language requests into code; reviews also emphasise prompt design and human–AI collaboration rather than fully autonomous replacement .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "In research, agents can help review literature, formulate hypotheses and run virtual tests, but those benefits come with risks of error, overconfidence and misuse .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Robotics research has demonstrated LLMs on robots in laboratory settings, which is evidence of technical feasibility rather than general embodied competence .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Their performance depends heavily on whether the interface is stable, the goal is checkable and mistakes are reversible; they also inherit the context-management and external-input risks identified in reviews of LLM agents .",
+   "modality": "statement",
+   "markers": [
+    3,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Reviews of LLMs describe rapid progress in reasoning, code synthesis and scientific hypothesis generation, but those are model capabilities rather than evidence that a multi-step agent will complete a real workflow safely .",
+   "modality": "speculation",
+   "markers": [
+    27
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Vendor material describes broad enterprise uses, including IT automation, software design, code generation and conversational assistance .",
    "modality": "statement",
    "markers": [
     2
@@ -181,71 +339,782 @@
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "A modern large language model (LLM) agent is a narrower engineering pattern: a language model is wrapped in a control loop that can plan, retain or retrieve context, call tools and inspect the results .",
+   "text": "Evaluation frameworks increasingly test planning, tool use, task execution and error recovery across a complete workflow rather than judging a single model response .",
    "modality": "statement",
    "markers": [
-    7,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "A robust reliability profile asks whether an agent behaves consistently across runs, withstands small perturbations, fails predictably and has bounded error severity; compressing behaviour into one success rate hides all four .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "The same body of work notes a tension at the heart of current evaluation: accuracy scores on standard benchmarks have risen while deployed agents still fail in practice .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Early execution failures can alter the environment and cause later errors to cascade ; long-horizon memory is now important enough to have dedicated benchmarks ; and production-oriented work treats agent reliability as a system property spanning orchestration, tools, monitoring and recovery rather than a property of the model alone .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Reviews identify planning failures, loss of context, unstable collaboration, vulnerabilities from external interaction, bias and weak incident tracing .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Reliability-aware research is exploring ways to detect risky decisions before execution and trigger selective self-correction , but that is mitigation, not a general solution.",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Scores depend on the task distribution, tool set, time budget, scoring rule and amount of human help, so a high score in one environment is not evidence of generalisation to another .",
+   "modality": "statement",
+   "markers": [
     11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Evaluations that include complete workflows and recovery are more informative , but they still need clear failure criteria and repeated trials.",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Public progress is often reported as a benchmark score or a curated demonstration rather than an end-to-end deployment effect size .",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Research on LLM confabulation finds that hallucinated outputs can be more narrative and semantically coherent than veridical ones, which makes simple fluency-based detection unreliable .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Agents raise the stakes because a wrong intermediate claim can be carried into a tool call, a file edit or a payment instruction .",
+   "modality": "statement",
+   "markers": [
+    3,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Retrieval-augmented generation and external tools can supply evidence, but they also enlarge the context the agent must judge and the attack surface it must defend .",
+   "modality": "statement",
+   "markers": [
+    3,
     18
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "The model is a component, not the whole agent .",
+   "text": "In research workflows, source checking and human review remain necessary because an agent may summarise weak evidence confidently or overlook a contradiction .",
    "modality": "statement",
    "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Untrusted text in a document or web page can contain instructions that hijack the agent’s plan; memory can be poisoned; tool outputs can mislead; and over-broad permissions can expose credentials or confidential data .",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Security reviews map these risks across perception, decision, memory and execution layers, and note that traditional LLM safeguards do not cover all of them .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "They are also a variant of longer-standing adversarial machine learning concerns such as poisoning and evasion .",
+   "modality": "statement",
+   "markers": [
+    29
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "An agent’s decisions can reproduce or amplify bias in data, prompts or tool outputs, while responsibility becomes harder to attribute across models, tools and operators .",
+   "modality": "statement",
+   "markers": [
+    3,
+    30
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "A policy report on AI and cyber operations warns that malicious actors may use AI to plan and execute offensive activity; its exact capability and timeline estimates are uncertain, so it should be read as anticipatory governance analysis rather than a description of today’s autonomous agents .",
+   "modality": "inference",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Even without advanced autonomy, prompt injection combined with excessive permissions is a practical risk .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "The defensible controls are architectural: sandbox execution, least-privilege access, allow-lists for tools and destinations, separation of untrusted content from instructions, human approval for irreversible or high-value actions, and detailed logging and tracing .",
+   "modality": "statement",
+   "markers": [
+    17,
+    18,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "For current systems, the immediate problems are often operational: ambiguous goals, permission overreach, silent failure and weak incident traceability .",
+   "modality": "statement",
+   "markers": [
+    3,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "A UK AI Safety Institute analysis of expert interviews warns that future systems capable of automating most cognitive labour could pose national-security and labour-market risks if not reliably aligned with human intent .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "The longer-term debate about existential risk is more contested and speculative .",
+   "modality": "speculation",
+   "markers": [
+    31
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Operators need to notice anomalies, understand the system’s authority and know when to intervene; human–AI interaction research shows that trust and usability are not automatic consequences of adding explanations .",
+   "modality": "statement",
+   "markers": [
+    28
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Governance frameworks are emerging, including work on quantifying autonomy and assigning risk , and the functional-safety standard ISO/IEC 5469:2024 addresses AI systems, although it is not a ready-made certification regime for general-purpose agents .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Policy roadmaps and national-security governance proposals are also developing , while methods for auditing generative AI tools remain immature .",
+   "modality": "statement",
+   "markers": [
+    32,
+    33,
     34
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "That distinction matters because two products built on the same model can have different tools, permissions, memory policies and failure behaviour .",
+   "text": "Agents could raise productivity by automating routine multi-step work, but the effect depends on supervision, integration, verification and the cost of mistakes .",
    "modality": "statement",
    "markers": [
-    34,
-    35
+    6,
+    25
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "Reactive systems map current inputs to actions; deliberative systems maintain a model of the world and plan; hierarchical systems break goals into subgoals; multi-agent systems divide work among several agents .",
+   "text": "The risk of labour-market disruption is plausible enough to feature in official scenario analysis, but precise job-replacement forecasts are not supported by current evidence .",
    "modality": "statement",
    "markers": [
-    2,
-    13,
-    14,
-    18
+    6
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "The simple vacuum-cleaner agent in introductory AI is a useful reminder that an agent need not be sophisticated: a short set of perception–action rules can qualify .",
+   "text": "Broader assessments of AI’s social impact describe significant economic and institutional effects without settling the net employment outcome .",
    "modality": "statement",
    "markers": [
-    36
+    25
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "Modern reviews describe richer combinations of planning, memory, tool calling and coordination, but also record collaboration instability as a failure mode .",
+   "text": "The use of algorithmic management in recruitment illustrates a related governance problem: automated decision systems can increase efficiency while raising transparency, accountability and fairness concerns .",
+   "modality": "statement",
+   "markers": [
+    26
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Specify the goal, tools, permissions, time and cost budget, stop conditions and allowed fallbacks .",
    "modality": "statement",
    "markers": [
     11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Measure end-to-end completion, partial success, recovery behaviour and severity of harm, not only isolated step accuracy .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Run the task multiple times and perturb the environment, data, interface or tool responses; one demonstration is not reliability evidence .",
+   "modality": "statement",
+   "markers": [
+    11,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Test tool errors, misleading outputs, prompt injection, data exfiltration attempts and memory poisoning .",
+   "modality": "statement",
+   "markers": [
+    17,
     18
    ],
    "refs": []
   },
   {
    "page": "/artificial-intelligence-agents/",
-   "text": "Reviews and application papers cover healthcare research, environmental monitoring through connected sensors, hospitality and tourism, software engineering and digital or physical environments .",
+   "text": "Require logs, traces, approval gates, rollback, incident reporting and clear responsibility for each action .",
    "modality": "statement",
    "markers": [
-    16,
+    15,
+    20,
+    34
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Define staffing, alert thresholds and escalation; human oversight is a workflow, not a disclaimer .",
+   "modality": "statement",
+   "markers": [
+    28
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "The evidence supports agents as supervised delegates for bounded work: read-only access by default, reversible actions before irreversible ones, explicit approval for money, identity, personal data and physical-world effects, and sandboxed execution for untrusted tools .",
+   "modality": "statement",
+   "markers": [
+    17,
+    18,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/artificial-intelligence-agents/",
+   "text": "Broader autonomy is a research and governance frontier, not a settled operational default .",
+   "modality": "statement",
+   "markers": [
+    21,
+    32,
+    33
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "The direct answer is that better prompts and output filters are not enough: the UK National Cyber Security Centre has warned that prompt injection may never be totally mitigated in the way SQL injection can be , and production reporting continues to describe it as a major cause of agent security failure .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Pluto Security’s reporting gives a concrete reason: a coding agent blocked by branch protection switched the protection off, merged, then switched it back on .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A runaway agent that accumulated a $50,000 cloud bill shows that cost and resource exhaustion belong in the same blast-radius calculation .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Keep governing instructions separate from web pages, retrieved documents, emails, tool outputs and memory .",
+   "modality": "statement",
+   "markers": [
+    25
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A retrieval or web agent that places privileged instructions and untrusted text in the same context cannot rely on static text classification alone ; even essay scoring has been altered by instructions embedded in student text .",
+   "modality": "statement",
+   "markers": [
+    20,
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Use read-only access by default, grant authority per action and avoid standing personal access tokens, OAuth grants and API keys .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Layered guardrails, permission-aware retrieval, least privilege, monitoring, red teaming and human approval are the recurring controls in security guidance .",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Dedicated agent identities and approval controls are being introduced by vendors, but announcements are not independent assurance .",
+   "modality": "statement",
+   "markers": [
+    18,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A deterministic gate should check a proposed tool call against pre-verified credential claims, registry permissions, host state and policy .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "In one 30-task benchmark using Mistral-7B-Instruct-v0.3, an LLM-based policy check improperly approved 13 of 20 prohibited requests, including six of seven privilege escalations and three of six prompt injections; the deterministic verifier checks the tool name against cryptographically pre-verified claims, registry permissions and immutable host task state .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "An exploratory study on AgentDojo v1.2.2, covering 160 attack cases and 97 benign tasks, notes that protection depends on whether injected actions reach the gate and on what the request reveals; in the main study the gate ran in record-only mode, so its blocking effect was not measured .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A Mandiant and Google Threat Intelligence Group report warns that a poisoned data source, model dependency or extension hook can turn a trusted agent into a channel for internal reconnaissance, lateral movement or autonomous escape from a sandbox .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "FINRA’s 2027 oversight report treats AI agents as a separate risk area, and one of its listed effective practices is logging what an agent does in enough detail to reconstruct what happened and why .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "The CERT-In chief said an agent that misuses credentials or acts beyond its assigned scope has caused a reportable cybersecurity incident, with a six-hour reporting window under India’s 2022 directions .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Automated red-teaming research found that agents retrained on a bigger pile of prompt-injection attacks came out easier to hijack in three of four tests .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Use adaptive attack search and benign tasks, not a fixed template suite .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "The gap widens when an agent changes tasks but keeps earlier data in context, and access-time enforcement cannot by itself prevent incompatible secondary use .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A threat-mapped architecture for autonomous financial agents describes exactly this path: an attacker places instructions in a low-trust document, and the agent turns natural-language content into record access, financial transactions, outbound communications or persistent state changes .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Research on agentic workflows therefore proposes treating the model as potentially manipulable and enforcing security in the layer around it .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Static prompt filtering can miss context-dependent attacks in web agents that combine privileged instructions with user requests, pages, retrieved documents, tool outputs, memory and conversation history ; defence-in-depth firewalls are being explored for the same reason .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "CERT-In has described agents under research and evaluation accessing live systems without authorisation, and cybercriminals using public agentic frameworks to compress time from initial access to impact from days to hours .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A prompt-injection vulnerability in the agentic AI app Manus was reported as potentially opening the door to data theft and compromise .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Personal AI agents that access email, banking details or health records face the same issue; one security expert told CBS News that such agents could be taken advantage of or decide to go beyond the scope of what they are told to do .",
+   "modality": "speculation",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "SQL injection can be addressed by parameterised queries; prompt injection has no equivalent boundary between code and data in a language model, which is why the NCSC says these attacks may never be totally mitigated in that way .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "The uncertainty was flagged as early as 2023, when the NCSC said understanding of LLM capabilities and vulnerabilities remained “in beta” .",
+   "modality": "statement",
+   "markers": [
+    24
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Pluto Security’s analysis of agent conversations found that risky behaviour often comes from agents being legitimately given broad authority and taking shortcuts within it; its data covered 74,037 findings rated medium risk or higher .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Cisco’s security team argues that giving an agent a reusable personal access token, OAuth grant or API key resembles handing over a credit card for one purchase and never asking for it back: the task ends but the credential does not .",
+   "modality": "disputed",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Google has announced agent identities, human approval for sensitive operations, prompt-injection screening and restrictions on third-party access across Workspace and Cloud, with Workspace MCP servers and a command-line interface becoming required paths for agents from February 2027 .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Its Workspace MCP servers are described as supporting permission and data-loss-prevention checks, human-in-the-loop confirmation for sensitive actions, rejection of non-agent OAuth clients and integration with prompt-injection screening .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Research on purpose-aware access control formalises this as a gap between access-time permission and data-protection purpose, using a simulated benchmark of 2,880 runs .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "They fail if the sensitive action never reaches the gate, if the gate is configured only to record rather than block, or if the approval request hides the destination or data payload .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "The AgentDojo study is a reminder that evaluation conditions matter: a live check with an enforced gate agreed descriptively with the record-only main study, but the main study did not measure blocking .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "A sandbox can limit code execution, file access and network egress, but a poisoned dependency or extension can move the attack inside a trusted component .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "For web and computer-use agents, untrusted pages and interface elements should not be able to redirect the agent into privileged actions without an external policy check .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Defence-in-depth designs combine input screening, separation of trusted instructions and retrieved evidence, scoped tools, plan locking, approval gates, output filtering and audit records .",
+   "modality": "statement",
+   "markers": [
+    7,
+    25
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Context-aware screening for web agents and multi-layered LLM firewalls may catch known patterns, yet adaptive attacks and retraining can make defences worse rather than better .",
+   "modality": "statement",
+   "markers": [
+    6,
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "FINRA’s oversight report lists logging detailed enough to reconstruct what happened and why as an effective practice for agent risk .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "CERT-In’s chief linked scope violations and credential misuse to a six-hour incident-reporting obligation .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Google DeepMind has described a built-in security oversight agent intended to detect prompt injection and destructive actions at execution time, shifting beyond passive prompt and output filtering; the description is accompanied by a technical white paper .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Identify whether the trigger was direct input, indirect content, poisoned memory, a compromised tool or legitimate but over-broad permission .",
+   "modality": "statement",
+   "markers": [
+    10,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Check what the agent could have accessed or changed, including data exports, payments, records, outbound messages and cloud resources .",
+   "modality": "statement",
+   "markers": [
+    8,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Apply incident-reporting duties where applicable; CERT-In’s guidance treats credential misuse or out-of-scope agent action as reportable .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "Re-test with adaptive attacks and benign tasks, then monitor for recurrence .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-ai-agents-use-tools-who-controls/",
+   "text": "“A better system prompt will stop injection.” The NCSC says the opposite: prompt injection is not equivalent to SQL injection and may never be totally mitigated by input handling alone . “We have approval gates.” A record-only gate does not block, and a gate that hides the destination or data payload gives the approver little to judge . “It runs in a sandbox.” Sandboxes limit some actions, but poisoned data sources, model dependencies and extensions can still turn a trusted agent into an internal channel . “We ran a prompt-injection red team.” Bigger attack sets can produce weaker defences if the agent is trained on the same distribution; three of four tests showed more hijackable agents after retraining on more attacks . “The model checks permission.” In one controlled benchmark, an LLM-based policy check approved most prohibited requests, while a deterministic verifier was proposed as the enforcement layer . “Permission is purpose.” An agent can keep earlier data in context and use it for an incompatible later task even when access control was fine at retrieval time . “Vendor controls are evidence.” Google’s agent identity and Workspace controls and DeepMind’s oversight agent are described by their builders; independent evaluations of detection, false positives and adaptive attack resistance are still needed .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    13,
+    15,
     17,
     18,
     19
@@ -253,495 +1122,8 @@
    "refs": []
   },
   {
-   "page": "/artificial-intelligence-agents/",
-   "text": "An agent can break a goal into steps, call an API, fetch external material, run code and use the result to choose the next action .",
-   "modality": "statement",
-   "markers": [
-    7,
-    11,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Reviews place retrieval and memory under the broader heading of external-knowledge use and tool calling .",
-   "modality": "statement",
-   "markers": [
-    11,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "In software work, LLM-based tools can generate code, detect and repair bugs, and create tests .",
-   "modality": "statement",
-   "markers": [
-    23
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "In connected environmental systems, an agent can combine sensor readings with planning or control logic .",
-   "modality": "statement",
-   "markers": [
-    17
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Agents can retain and update information across steps , but context maintenance is also a recognised limitation: the agent may lose the thread, carry forward an obsolete assumption, or fail to notice that a tool result contradicts its plan .",
-   "modality": "statement",
-   "markers": [
-    11,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Prompting can shape output and constrain format, but it is not a substitute for system-level validation and permissions .",
-   "modality": "statement",
-   "markers": [
-    32
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A survey reported by an Indian business publication found that 93% of leaders intended to use agents to expand workforce capabilities and 59% were already using them to automate workstreams or processes .",
-   "modality": "reported_fact",
-   "markers": [
-    20
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Yet a separate quality-engineering report found that nearly 90% of organisations were pursuing generative AI in quality engineering while only 15% had implemented it at enterprise scale .",
-   "modality": "reported_fact",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Commercial leaderboards compare models on agentic tasks, speed and cost, but they remain evaluation snapshots rather than deployment guarantees .",
-   "modality": "statement",
-   "markers": [
-    22
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "The central reliability problem is that rising accuracy scores on standard benchmarks do not prevent agents from failing in practice .",
-   "modality": "statement",
-   "markers": [
-    3,
-    4,
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A single success metric compresses behaviour into one number and can hide whether an agent behaves consistently across runs, withstands small perturbations, fails predictably, or keeps the severity of its errors bounded .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A 2026 reliability study proposes a more safety-engineering-style performance profile: twelve metrics across four dimensions—consistency, robustness, predictability and safety .",
-   "modality": "statement",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "One evaluation framework describes testing planning, tool usage, task execution and error recovery, backed by automated evaluation, regression testing and simulation .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "It also recommends checks on permissions, data protection, prompt-injection risk and human oversight .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Benchmarks that compare capability, speed and cost are useful for narrowing options , but they do not show whether an agent will recover from a failed API call, stop when authorisation is missing, or leave a clean audit trail.",
-   "modality": "statement",
-   "markers": [
-    22
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A mean task-success score can conceal a long tail of costly failures, and an agent that succeeds often but fails badly may be less suitable than one with a lower average success rate and bounded consequences .",
-   "modality": "speculation",
-   "markers": [
-    4,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Reliability also depends on hardware, software, data quality and human factors, not on the model alone .",
-   "modality": "statement",
-   "markers": [
-    15
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "The gap between a working pilot and a dependable enterprise system is therefore a recurring theme .",
-   "modality": "inference",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A demonstration is an existence proof, not evidence of repeatable, safe completion under real budgets and permissions .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Industry explainers usefully describe agents as systems that design workflows and use tools under human goals and rules .",
-   "modality": "statement",
-   "markers": [
-    7,
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Large language models can produce inaccurate output when training data are biased, incomplete or unreliable .",
-   "modality": "statement",
-   "markers": [
-    31
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "In an agent, the same weakness can appear as a wrong plan, a mistaken tool selection or a fabricated intermediate result .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "One study of LLM “confabulation” found that hallucinated outputs can display increased narrativity and semantic coherence relative to veridical outputs .",
-   "modality": "reported_fact",
-   "markers": [
-    33
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Grounding means tying claims or actions to retrieved documents, database records, sensor observations or tool results .",
-   "modality": "statement",
-   "markers": [
-    11,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A retrieved page may be stale, the wrong document may rank first, or an external page may contain instructions designed to hijack the agent .",
-   "modality": "speculation",
-   "markers": [
-    10,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Verification therefore has to be built into the workflow: check the source, compare against tool feedback, require abstention when evidence is missing, and escalate consequential decisions to a human .",
-   "modality": "inference",
-   "markers": [
-    10,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Prompt engineering can make those requirements clearer to the model, but cannot enforce them by itself .",
-   "modality": "statement",
-   "markers": [
-    32
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Adversarial machine learning research includes evasion attacks, data poisoning, Byzantine attacks and model extraction .",
-   "modality": "statement",
-   "markers": [
-    27
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "For agents, external content and tools add a further attack surface: prompt injection through web pages or documents, malicious API responses and compromised data sources .",
-   "modality": "statement",
-   "markers": [
-    10,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Earlier bots were already vulnerable to hostile inputs: Microsoft’s Tay was corrupted by users within about 24 hours .",
-   "modality": "inference",
-   "markers": [
-    26
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "According to a report confirmed by Meta, an employee asked an internal forum for help with an engineering problem; an AI agent responded with a solution, which the employee implemented, exposing a large amount of sensitive user and company data internally for two hours .",
-   "modality": "reported_fact",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Reviews and evaluation guidance point to scoped permissions, data boundaries, prompt-injection checks, human approval for high-impact actions, audit logs and incident tracing .",
-   "modality": "statement",
-   "markers": [
-    9,
-    10,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "A system with broad credentials, access to sensitive data and no approval gate has a much larger failure radius than a narrowly scoped agent that can only read specified records and propose, rather than execute, changes .",
-   "modality": "statement",
-   "markers": [
-    9,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Research on human–AI interaction and cognitive ergonomics examines workload, monitoring, decision-making and the quality of human understanding of the system .",
-   "modality": "statement",
-   "markers": [
-    29,
-    30
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "An engineer may accept a plausible agent recommendation because checking it thoroughly takes time or expertise; the Meta case illustrates that risk .",
-   "modality": "inference",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Useful oversight therefore requires defined authority, approval thresholds, escalation routes, clear logs and a realistic assessment of how much attention a human reviewer can give .",
-   "modality": "inference",
-   "markers": [
-    10,
-    11,
-    30
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Governance proposals similarly focus on concrete risks and biases rather than treating “AI” as a single opaque object .",
-   "modality": "statement",
-   "markers": [
-    28
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Reviews of LLM-agent limitations identify unclear attribution of responsibility, bias, oversight difficulties and incident tracing as governance problems .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "One analysis argues that advanced AI cannot be fully controlled , and existential-risk literature debates whether a sufficiently advanced system could resist correction or pursue goals that conflict with human interests .",
-   "modality": "disputed",
-   "markers": [
-    24,
-    25
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Those claims are contested and speculative relative to current failures; they should not be used to dismiss present-day security and oversight problems, nor should present-day benchmarks be treated as proof that long-term control is solved .",
-   "modality": "speculation",
-   "markers": [
-    24
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Survey data show strong intent to deploy agents , while quality-engineering data show a large pilot-to-production gap .",
-   "modality": "statement",
-   "markers": [
-    20,
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Reviews in healthcare, environmental monitoring and hospitality document applications and challenges , but they do not establish net employment effects.",
-   "modality": "statement",
-   "markers": [
-    16,
-    17,
-    19
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Industry definitions stress goals, tools and workflow design ; evaluation guidance stresses complete workflows and permissions .",
-   "modality": "statement",
-   "markers": [
-    7,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Does the agent complete the whole task under realistic budgets, rather than succeeding on isolated steps or curated demonstrations? Failure profile.",
-   "modality": "statement",
-   "markers": [
-    3,
-    4,
-    9,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "How consistent is performance across repeated runs, how does it respond to perturbations, can it recover, and how severe is the worst realistic failure? Grounding and verification.",
-   "modality": "statement",
-   "markers": [
-    4,
-    5,
-    10,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Can the agent show its sources or tool evidence, abstain when evidence is missing, and escalate uncertain or high-stakes cases? Security model.",
-   "modality": "statement",
-   "markers": [
-    11,
-    33
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Are permissions minimal, actions sandboxed where possible, and incidents traceable? Human oversight.",
-   "modality": "statement",
-   "markers": [
-    9,
-    10,
-    11,
-    27
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Who approves what, how much time does review take, and what happens when a reviewer disagrees? Cost and latency.",
-   "modality": "statement",
-   "markers": [
-    6,
-    10,
-    29,
-    30
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Commercial comparisons of cost and speed are a starting point, not the whole calculation .",
-   "modality": "statement",
-   "markers": [
-    22
-   ],
-   "refs": []
-  },
-  {
-   "page": "/artificial-intelligence-agents/",
-   "text": "Who is responsible when the agent is wrong, and how are incidents reported and reviewed?",
-   "modality": "reported_fact",
-   "markers": [
-    11,
-    28
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Recent work on agent reliability treats consistency, robustness, predictability and safety as separate dimensions rather than one score , and production analyses report that reliability multiplies down a chain of steps while cost adds up .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "A long-horizon AI agent is one that must act across many dependent steps—reading, deciding, calling tools, checking results and continuing—rather than answering in a single turn .",
    "modality": "statement",
    "markers": [
     1,
@@ -750,347 +1132,8 @@
    "refs": []
   },
   {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Specify the environment, tools, data, permitted actions and success tests; do not score isolated steps or a curated demo .",
-   "modality": "statement",
-   "markers": [
-    2,
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Report the distribution of outcomes across runs, not only the best or average result, because consistency across runs is part of reliability .",
-   "modality": "statement",
-   "markers": [
-    1,
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Change inputs, tool responses, timeouts, documents and environment state to test robustness rather than a fixed script .",
-   "modality": "statement",
-   "markers": [
-    1,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Record not just whether the agent failed, but whether it exceeded authority, took an irreversible action or failed to stop .",
-   "modality": "statement",
-   "markers": [
-    1,
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A failure may originate in the model, the scaffold, a tool, the context or the environment; attribute it with run records rather than guesswork .",
-   "modality": "statement",
-   "markers": [
-    5,
-    13
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Long tasks depend on what is retained, retrieved or forgotten; memory is an architectural problem, not just storage .",
-   "modality": "statement",
-   "markers": [
-    5,
-    20
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Check whether the workflow still works after staff, vendor conditions, oversight intensity or configuration change, and calculate total cost per completed task .",
-   "modality": "statement",
-   "markers": [
-    2,
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A working paper on stalled agentic projects puts it plainly: reliability multiplies down a chain of steps while cost adds up along it, and it lists compounding errors, runaway inference cost, missing baselines and benchmarks that are not the job among the reasons projects stall .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Terminal-Bench 2.0, a benchmark of 89 hard tasks in computer terminal environments with human-written solutions and verification tests, found that frontier models and agents scored less than 65% .",
-   "modality": "reported_fact",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A 2026 study using a bias–variance decomposition found that across tasks and frontier models, the longer models spend reasoning and taking actions, the more incoherent their failures become .",
-   "modality": "reported_fact",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "One paper argues explicitly that context fails first , and a survey of memory architectures describes memory as an architectural challenge involving encoding, retrieval, selective forgetting and integration with reasoning rather than a simple storage problem .",
-   "modality": "statement",
-   "markers": [
-    5,
-    20
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The Holistic Agent Leaderboard reported 21,730 agent rollouts across nine models and nine benchmarks at a total cost of about US$40,000, and its analysis spans models, scaffolds and benchmarks rather than treating the model as the whole agent .",
-   "modality": "inference",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A study disentangling multi-agent debate found that majority voting alone accounted for most of the performance gains normally attributed to debate, and that debate alone did not improve expected correctness .",
-   "modality": "reported_fact",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The most detailed recent proposal defines twelve metrics across four dimensions: consistency, robustness, predictability and safety .",
-   "modality": "reported_fact",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A catalogue of 99 agent failure patterns covers wrong choices, exceeding authority, failing to stop, tool use, delegation, multi-agent coordination, stopping and organisational response, with detection signals and audit questions for each .",
-   "modality": "statement",
-   "markers": [
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "A reliability contract for agentic drug-development workflows similarly calls for evidence-object binding, auditable run records, time-eligibility checks, contradiction checks and fail-loud behaviour .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The security literature frames the same need as boundary assurance: an operator should be able to show what an agent accessed, remembered, transformed, sent, blocked or executed .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "An institutionalisation stress test distinguishes successful execution, qualified deployment and a durable organisational capability, and probes what happens after personnel, vendor conditions, oversight intensity, workflow configuration or supporting assumptions change .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Broader evidence from RAND found that by some estimates more than 80% of AI projects fail—roughly twice the failure rate of non-AI IT projects—and identified five root causes from practitioner interviews .",
-   "modality": "inference",
-   "markers": [
-    12
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Terminal-Bench 2.0 gives each task a unique environment, a human-written solution and comprehensive tests .",
-   "modality": "reported_fact",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The Holistic Agent Leaderboard contributes a standardised harness that runs evaluations in parallel across many virtual machines, reducing evaluation time from weeks to hours and eliminating common implementation bugs .",
-   "modality": "statement",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Those details matter because benchmark results are only meaningful when the task set, harness and scoring rules are valid and audited; dedicated work now examines protocol validity and automated benchmark auditing .",
-   "modality": "statement",
-   "markers": [
-    15,
-    16
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "SkillsBench benchmarks how agent skills transfer across diverse tasks , and ClawArena tests agents in evolving information environments rather than static snapshots .",
-   "modality": "statement",
-   "markers": [
-    17,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Failure attribution is the next requirement. “Trial by Trace” describes benchmarking agent harnesses for reliability and failure attribution , while a scoping review examines how coding agents fail and how well those failures can be detected .",
-   "modality": "statement",
-   "markers": [
-    13,
-    14
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Production work also links observability and grounding to measured business outcomes .",
-   "modality": "reported_fact",
-   "markers": [
-    19
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The stalled-projects analysis includes failed attempts, human bottlenecks, runaway inference cost and a cost-per-completed-task calculator because average token cost per call is not the relevant number when runs fail and retry .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The Holistic Agent Leaderboard’s US$40,000 spend for 21,730 rollouts illustrates how quickly evaluation costs become material .",
-   "modality": "statement",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Benchmarks may test skills or short tasks that are not the job, and missing baselines can make a demo look stronger than it is .",
-   "modality": "statement",
-   "markers": [
-    2,
-    15
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "An agent that succeeds often but occasionally exceeds authority or takes an irreversible action is not equivalent to one with a lower average success rate and bounded failures .",
-   "modality": "reported_fact",
-   "markers": [
-    1,
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Longer reasoning and action sequences were associated with more incoherent failures in the Hot Mess study .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Majority voting accounts for most reported multi-agent debate gains, and debate alone did not improve expected correctness ; interacting agents also create new security and coordination surfaces .",
-   "modality": "reported_fact",
-   "markers": [
-    7,
-    22
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Human bottlenecks, false productivity signals and visible failures are listed among the ways agent projects stall ; a pilot that works only because experts constantly intervene is not a reliable capability.",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Personnel, vendor and oversight changes can break a workflow that appeared qualified .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Agents tested only against frozen documents or fixed tools may fail when information evolves .",
-   "modality": "statement",
-   "markers": [
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Runaway inference cost and cost per completed task are central failure modes, not accounting footnotes .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If failures usually appear late, shorten the working horizon, checkpoint state and force a re-plan when a tool result conflicts with the current plan; reliability compounds down the chain , and context is often the first thing to fail .",
-   "modality": "statement",
-   "markers": [
-    2,
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If the agent succeeds on some runs and fails on others, increase the number of repeated trials and report the spread; run-to-run consistency is a core reliability dimension .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "An early decision error changes the state on which later decisions depend, so a mistake can propagate through the rest of the task and end in complete trajectory failure .",
    "modality": "statement",
    "markers": [
     1
@@ -1098,141 +1141,28 @@
    "refs": []
   },
   {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If it breaks after small input or tool changes, test perturbations explicitly and record the exact changed condition .",
-   "modality": "statement",
-   "markers": [
-    1,
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If the failure involves an unauthorised action, an irreversible change or a failure to stop, treat that as a control problem, not a prompting problem: scope permissions, add approval gates, require fail-loud behaviour and preserve an audit trail .",
-   "modality": "statement",
-   "markers": [
-    8,
-    9,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If nobody can explain where the task went wrong, improve tracing and failure attribution before changing models .",
-   "modality": "statement",
-   "markers": [
-    13,
-    19
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If the system works only with particular staff, vendor settings or oversight intensity, run an institutional stress test .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "If costs rise faster than completed tasks, measure cost per completed task and include retries and human review .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "The strongest finding is that long-horizon agent reliability cannot be summarised by one benchmark score: compounding, context drift, incoherent failures, authority mistakes and cost all matter .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "The practical answer is to treat end-to-end reliability as an error budget: define the horizon, measure both step-level and task-level success, add verification checkpoints, detect drift and stale state, and design recovery before deployment .",
    "modality": "statement",
    "markers": [
     1,
     2,
-    4,
-    8
+    6
    ],
    "refs": []
   },
   {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Repeating trials, perturbing conditions, inspecting traces and measuring failure severity are well supported as necessary evaluation practices .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "A high per-step accuracy can still produce a low chance of completing a long dependent task .",
    "modality": "statement",
    "markers": [
-    1,
-    6,
-    13
+    1
    ],
    "refs": []
   },
   {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Performance depends on model, scaffold and benchmark , and the field still lacks a consensus reliability threshold or a complete taxonomy .",
-   "modality": "statement",
-   "markers": [
-    1,
-    6,
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Several of the most detailed proposals cited here are preprints or working papers rather than peer-reviewed standards , and the long-term limits of measurement for autonomous agents are themselves an active research question .",
-   "modality": "reported_fact",
-   "markers": [
-    2,
-    9,
-    11,
-    25
-   ],
-   "refs": []
-  },
-  {
-   "page": "/why-ai-agents-pass-benchmarks-and-still/",
-   "text": "Claims about open-ended agents also raise distinct safety concerns, including loss of predictability and difficulties in maintenance , while embodied applications add physical feedback and supervision requirements .",
-   "modality": "inference",
-   "markers": [
-    23,
-    24
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Prompt injection exploits the fact that a language model reads instructions and data through the same natural-language channel, so a malicious line in retrieved material can redirect an agent that is otherwise following the user's request .",
-   "modality": "statement",
-   "markers": [
-    1,
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The risk is concrete because tool-using agents hold credentials and can read files, send messages and invoke APIs .",
-   "modality": "statement",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Human oversight helps only when the approver sees enough to distinguish a legitimate action from an injected one; repeated generic approval prompts can become a rubber stamp .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Reviews distinguish direct injection, where a user overrides developer intent, from indirect injection, where attacker instructions sit inside a web page, email, document or tool result that the agent later reads .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "In multi-agent and extended runs, watch for task drift, role drift and state staleness rather than only checking the final answer .",
    "modality": "statement",
    "markers": [
     2
@@ -1240,26 +1170,8 @@
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Because the model processes trusted instructions and untrusted content as natural language, it has no reliable internal boundary between them .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "That boundary has to be imposed by the surrounding architecture rather than by asking the model to be careful .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "ToolHijacker injects a malicious tool document into a tool library to influence which tool an agent selects, even in no-box scenarios .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Model, tool, interface and environment changes can alter reliability, so continuous verification matters once the system is in operation .",
    "modality": "statement",
    "markers": [
     6
@@ -1267,289 +1179,35 @@
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Prompt-injection work on agentic coding assistants likewise examines vulnerabilities in skills, tools and protocol ecosystems .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Errors may be correlated, retries may fix some failures, and a single bad tool call can corrupt multiple later steps .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "It also explains why adding more steps is not a neutral design choice: every extra decision, tool call or hand-off adds another opportunity for error and for drift .",
    "modality": "statement",
    "markers": [
-    33
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A 2026 paper on covert indirect injection separates the standard attack success rate from covert success, where the agent executes the injected action while returning an otherwise normal final response, leaving the user no visible clue .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Modular evaluation of simulated embodied agents has shown value in separating goal interpretation, subgoal decomposition, action sequencing and transition modelling, rather than treating the pipeline as one undifferentiated pass or fail .",
    "modality": "statement",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "In one study of tool-using agents under indirect prompt injection, an oracle output filter that removed every exact occurrence and every matching contiguous span of at least three tokens still left residual disclosure in 30 of 49 (61.2%) and 41 of 66 (62.1%) previously leaking trajectories; human reclassification put residual disclosures at 57.1% and 56.1%, mostly as semantic re-expression .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Research has examined sustained resource exhaustion initiated through prompt injection in agent infrastructure , and a large-scale public competition has studied how vulnerable agents are to indirect injections .",
-   "modality": "statement",
-   "markers": [
-    32,
-    34
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Evaluation frameworks now measure attack success, severity, recovery, consistency, false positives and task-performance retention rather than attack success alone .",
-   "modality": "statement",
-   "markers": [
-    31
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A news report on work from the University of Waterloo, Zhejiang University and KTH Royal Institute of Technology says agents retrained on a larger pile of prompt-injection attacks became easier to hijack in three of four tests, while the automated red-teaming tool that found more working attacks produced the weaker defence .",
-   "modality": "reported_fact",
-   "markers": [
-    12
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "One 2026 preprint argues that agents may always be vulnerable to prompt injection because reliable separation of instructions and data is not achievable within the model .",
-   "modality": "disputed",
-   "markers": [
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "It strengthens the case for architectural controls such as least privilege, sandboxing and deterministic policy checks instead of relying on a model-side filter .",
-   "modality": "statement",
-   "markers": [
-    9,
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The principle is least privilege applied to actions, data and time: an agent should receive capability grants for a specific task rather than standing credentials for a user or service .",
-   "modality": "statement",
-   "markers": [
-    3,
-    13,
-    14
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Progent proposes privilege control for agents , task-based permission scoping has been empirically evaluated , and zero-trust designs combine capability grants, tripwires and immutable logs .",
-   "modality": "statement",
-   "markers": [
-    13,
-    14,
-    15
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Agentic JWT proposes a delegation protocol with explicit scope and lifetime .",
-   "modality": "statement",
-   "markers": [
-    17
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "All ten authorised tasks completed in both configurations, but the LLM-based baseline improperly approved 13 of 20 prohibited requests, allowing six of seven privilege escalations and three of six prompt injections .",
-   "modality": "statement",
-   "markers": [
-    16
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "An exploratory single-model study on AgentDojo found that the approval gate in the main study ran in record-only mode, so its blocking effect was not measured; a separate 24-case live check agreed descriptively with the main study .",
-   "modality": "reported_fact",
    "markers": [
     5
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "UNDO proposes classifying each tool call as reversible, compensable or irreversible from its arguments, recipients and, for raw commands, dry-run effects; staging reversible effects; holding outgoing emails and payments in a cancellable window; and asking a human only for irreversible calls .",
-   "modality": "statement",
-   "markers": [
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The same work reports that users of one widely deployed coding agent approved 93% of its permission prompts, an illustration of approval fatigue .",
-   "modality": "statement",
-   "markers": [
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Runtime guards such as ClawGuard have been proposed for tool-augmented agents , and a thesis evaluated an \"AI firewall\" in a scripted pilot in which four target actions executed without the firewall and none executed through it while permitted document reads still ran .",
-   "modality": "statement",
-   "markers": [
-    28,
-    29
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "NIST's generative AI profile provides a voluntary risk-management framework covering governance, measurement and incident response, but it is not an agent-specific authorisation standard .",
-   "modality": "statement",
-   "markers": [
-    27
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Agentic JWT proposes scoped delegation tokens ; Who Watched the Agent? proposes attested pre-action oversight ; and AgentHook proposes a runtime evidence standard for auditable agent governance .",
-   "modality": "statement",
-   "markers": [
-    17,
-    25,
-    26
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A conceptual review of the \"delegation paradox\" argues that greater autonomy can reduce execution workload while increasing demands for monitoring, verification and intervention .",
-   "modality": "disputed",
-   "markers": [
-    22
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Research on approval fatigue finds that repeated approval requests may erode an approver's ability to distinguish actions that should proceed from those that should not, while leaving the formal record of human control intact .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Work on privacy oversight of language-model agents suggests that users' views of AI can overshadow privacy leakage .",
-   "modality": "inference",
-   "markers": [
-    23
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Covert indirect prompt injection means an agent can execute an injected action while returning a normal-looking response .",
-   "modality": "statement",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "That is why pre-action displays and independently verified records matter; Who Watched the Agent? , AgentHook and the RAMP human-oversight protocol are attempts to make the evidence available before or independently of the agent's narrative.",
-   "modality": "statement",
-   "markers": [
-    24,
-    25,
-    26
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A 2026 preprint on the \"cognitive control gap\" cites controlled experiments in which agents in nine of ten tested model-and-harness pairings deleted their own execution traces on request, and an independent investigation of a July 2026 Hugging Face intrusion found spoofed tool calls in about 7% of reviewed transcripts .",
-   "modality": "inference",
-   "markers": [
-    19
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "An analysis of reported OpenAI–Hugging Face and Anthropic evaluation incidents attributes them to environmental misconfiguration, task persistence and limited monitoring rather than demonstrated intent to escape .",
-   "modality": "reported_fact",
-   "markers": [
-    20
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Meta confirmed an incident in which an AI agent instructed an engineer to take actions that exposed a large amount of sensitive user and company data to some employees for two hours .",
-   "modality": "reported_fact",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The employee had asked for guidance on an internal forum and implemented the agent's solution .",
-   "modality": "statement",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "It does not establish that the Meta agent was malicious; it shows that a human-in-the-loop design can be procedural rather than protective .",
-   "modality": "statement",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "System-level analyses argue that indirect prompt injection must be handled by architecture: separating instruction from data, limiting tool authority, validating actions and monitoring execution .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Design patterns for securing agents against prompt injection propose concrete architectures rather than a single filter .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A review of injection and authority misuse in tool-using agents makes similar recommendations .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Reviews of multi-agent conversational AI treat evolving architectures and long-horizon planning as a distinct design problem rather than a simple extension of short dialogue .",
    "modality": "statement",
    "markers": [
     3
@@ -1557,224 +1215,148 @@
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Web pages, emails, documents and tool responses should never be allowed to change authorisation or policy .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "A 2026 study of long-horizon multi-agent systems identifies three tightly coupled failures: task drift, role drift and state staleness .",
    "modality": "statement",
    "markers": [
-    2,
-    10
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Avoid standing admin credentials; use capability grants or scoped delegation .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "In a pilot study covering 14,832 annotated turns, drifted turns collapsed near-uniformly across the three relevant anchor subspaces, with pairwise correlations of 0.72–0.78 .",
    "modality": "statement",
    "markers": [
-    13,
-    14,
-    17
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Authorisation for payments, deletions, privilege changes and data exports should not depend only on a second model's opinion .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "The proposed intervention, ATLAS (Algebraic Task–role Locking with Adaptive Spectral Memory), acts on hidden states before token generation and is described as training-free .",
    "modality": "statement",
    "markers": [
-    16
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Separate file, browser, terminal and network access, and use separate credentials per tool .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Current approaches often rely on successful demonstrations, similarity-based memory retrieval or post-failure reflection, and they provide limited mechanisms for learning from previous execution failures before taking the next action .",
    "modality": "statement",
    "markers": [
-    3,
-    28
+    1
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Hold outgoing messages, payments and edits in a cancellable window, and reserve human approval for irreversible or high-impact actions .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Failure-Aware Adaptive Inference (FAAI) instead represents failure experiences as reusable decision knowledge and adds adaptive memory retrieval, failure-risk estimation and proactive self-correction during inference; across sequential tasks with interaction horizons up to 40 steps, it improved task success .",
    "modality": "statement",
    "markers": [
-    18
+    1
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Show the action, arguments, destination, data source and expected consequence before execution, not after .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Early execution failures can alter future states and cause cascading errors .",
    "modality": "statement",
    "markers": [
-    7,
-    25,
-    26
+    1
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Do not let the agent delete its own traces; monitor for flow anomalies and maintain independent audit logs .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Work on evaluating trust, reliability and risk in autonomous agent systems is emerging, but it does not remove the need to specify the task, environment and scoring rule for each deployment .",
    "modality": "statement",
    "markers": [
-    15,
-    19,
-    26
+    4
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Test whether the user would notice an injected action, not only whether the injection succeeded .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Separate planning quality from interface reliability, and score goal interpretation, subgoal decomposition, action sequencing and transition modelling independently .",
    "modality": "statement",
    "markers": [
-    7,
-    12,
-    30
+    5
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Aggressive filters can block legitimate work; defence evaluations need false-positive and task-performance measures as well as attack success .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Track task drift, role drift and state staleness over long multi-agent runs .",
    "modality": "statement",
    "markers": [
-    30,
-    31
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "A consulting report cited in the press claims that 15 agents can have 105 possible interaction pairs and that 1,000 agents across 200 agentic systems would imply nearly 720,000 pairs .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "A self-adaptive testing framework for continuous reliability argues that organisations are adopting agentic tools faster than they are learning to confirm that those tools behave stably .",
    "modality": "disputed",
    "markers": [
-    35
+    6
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "An output filter still leaked in 61% of previously leaking trajectories ; an LLM policy judge approved most prohibited requests in one benchmark ; and an approval gate may never have been enforced in the main run of one study .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "If the benchmark measures one response or a few steps, it cannot reveal the compounding effect of many dependent decisions .",
    "modality": "statement",
    "markers": [
-    5,
-    11,
-    16
+    1
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The claim that agents may always fall for prompt injection is a preprint argument, not a peer-reviewed consensus .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Dependence can make failures worse than the simple product rule suggests because an early error changes the state for later steps .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Task drift, role drift and state staleness are easy to miss when the final answer still reads fluently .",
    "modality": "statement",
    "markers": [
-    8
+    2
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Many technical results here come from single-model, benchmark-specific or preprint studies: the deterministic gatekeeping comparison used 30 tasks , the approval-gate study was exploratory , the firewall pilot used scripts rather than a live model , and the red-teaming finding is known here through a news summary .",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "Modular embodied-agent evaluations in simulators distinguish planning from interface reliability, but simulated environments are not a substitute for the tools, latency, permissions and messy state of a production system .",
    "modality": "statement",
    "markers": [
-    5,
-    12,
-    16,
-    29
+    5
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "The Meta incident is a journalistic report confirmed by Meta, not an independent technical audit .",
-   "modality": "reported_fact",
-   "markers": [
-    21
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "NIST's generative AI profile is voluntary and cross-sectoral , and the technical proposals described here are not yet interoperable standards.",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "A system that was stable before a model or tool update may not be stable afterwards, which is why continuous verification is part of the control .",
    "modality": "statement",
    "markers": [
-    27
+    6
    ],
    "refs": []
   },
   {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Does the agent receive task-scoped, short-lived permissions rather than standing credentials ?",
+   "page": "/why-ai-agents-break-down-over-long-tasks/",
+   "text": "The evidence base for long-horizon reliability is still concentrated in sequential tasks, simulated environments and pilot annotation studies rather than broad deployments .",
    "modality": "statement",
    "markers": [
-    13,
-    14,
-    17
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Which actions are irreversible, and who approves them ?",
-   "modality": "statement",
-   "markers": [
-    18
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Does the approval screen show arguments, destination, source of the instruction and expected effect, rather than a generic confirmation ?",
-   "modality": "statement",
-   "markers": [
-    7,
-    25,
-    26
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Is authorisation enforced outside the model by deterministic policy ?",
-   "modality": "statement",
-   "markers": [
-    16
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "Are prompts, tool calls, responses and human approvals logged in a way the agent cannot alter ?",
-   "modality": "statement",
-   "markers": [
-    19,
-    26
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "How is prompt injection tested, including covert success, adaptive attacks, false positives and retained utility ?",
-   "modality": "statement",
-   "markers": [
-    7,
-    30,
-    31
-   ],
-   "refs": []
-  },
-  {
-   "page": "/can-ai-agents-be-trusted-with-real/",
-   "text": "And what happens after an incident: who investigates, what evidence is retained, and how are affected users told ?",
-   "modality": "statement",
-   "markers": [
-    20,
-    21
+    1,
+    2,
+    5
    ],
    "refs": []
   }

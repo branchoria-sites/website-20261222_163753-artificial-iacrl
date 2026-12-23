@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "About AI Agents"
+title: "About AI Agent Limits"
 permalink: /about/
-description: "What AI Agents covers and how its content is produced."
-last_modified_at: "2026-12-23 09:46:47"
+description: "What AI Agent Limits covers and how its content is produced."
+last_modified_at: "2026-12-23 22:53:12"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -16,9 +16,9 @@ toc_items:
     text: "Updates"
     id: "updates"
 ---
-AI Agents is an independently published reference site.
+AI Agent Limits is an independently published reference site.
 
-Practical guides on AI Agents, organized for fast browsing and comparison.
+Practical guides on AI Agent Limits, organized for fast browsing and comparison.
 
 ## How content is produced
 

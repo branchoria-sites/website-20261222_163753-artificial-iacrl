@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-23 09:46:47"
+last_modified_at: "2026-12-23 22:53:12"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -25,7 +25,7 @@ toc_items:
     text: "Changes"
     id: "changes"
 ---
-The information on AI Agents is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
+The information on AI Agent Limits is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 
 ## No professional advice
 
@@ -41,7 +41,7 @@ Links to third-party sites (including retailer and video sites) are provided for
 
 ## Intellectual property
 
-The compilation, original text and design of AI Agents are © 2026 AI Agents. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
+The compilation, original text and design of AI Agent Limits are © 2026 AI Agent Limits. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
 
 ## Limitation of liability
 

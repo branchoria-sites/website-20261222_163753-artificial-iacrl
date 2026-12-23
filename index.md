@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "What AI Agents Can Do, and Where They Still Fail"
-page_heading_title: "What AI Agents Can Do, and Where They Still Fail"
-heading_title: "What AI Agents Can Do, and Where They Still Fail"
+title: "AI Agents Can Act, But Can They Be Trusted?"
+page_heading_title: "AI Agents Can Act, But Can They Be Trusted?"
+heading_title: "AI Agents Can Act, But Can They Be Trusted?"
 permalink: /
 home: true
-last_modified_at: "2026-12-23 09:46:48"
+last_modified_at: "2026-12-23 22:53:13"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -368,19 +368,19 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-8bc1a6c9dc.jpg
-  preview_image: /assets/images/social-preview-social-8bc1a6c9dc.jpg
-image: /assets/images/social-preview-social-8bc1a6c9dc.jpg
-site_image_description: A desktop robot arm on a workbench extends toward a small component while an engineer's hand rests on a red stop button beside a...
-social_image_alt: Preview card for "What AI Agents Can Do, and Where They Still Fail", with the article title in AI Agents branding.
+  og_image: /assets/images/social-preview-social-4dee311027.jpg
+  preview_image: /assets/images/social-preview-social-4dee311027.jpg
+image: /assets/images/social-preview-social-4dee311027.jpg
+site_image_description: A white humanoid robot arm reaches toward a laptop on a cluttered laboratory desk while a researcher watches through a glass...
+social_image_alt: Preview card for "AI Agents Can Act, But Can They Be Trusted?", with the article title in AI Agent Limits branding.
 social_card_layout: image
 ---
 
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
 <p class="home-structure-intro-kicker">Topic guide</p>
-<h1 class="home-structure-intro-title">What AI Agents Can Do, and Where They Still Fail</h1>
-<p class="home-structure-intro-summary">A practical guide to What AI Agents Can Do, and Where They Still Fail, from the main overview to focused routes through the topic.</p>
+<h1 class="home-structure-intro-title">AI Agents Can Act, But Can They Be Trusted?</h1>
+<p class="home-structure-intro-summary">A practical guide to AI Agents Can Act, But Can They Be Trusted?, from the main overview to focused routes through the topic.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
 <a class="home-structure-action home-structure-action-primary" href="{{ '/artificial-intelligence-agents/' | relative_url }}">Start here</a>
 <a class="home-structure-action home-structure-action-secondary" href="#browse-reports">Browse or search</a>
@@ -388,8 +388,8 @@ social_card_layout: image
 </div>
 <nav class="home-structure-start-links" aria-label="Recommended starts">
 <span class="home-structure-start-label">Recommended starts</span>
-<a class="home-structure-start-link" href="{{ 'why-ai-agents-pass-benchmarks-and-still/' | relative_url }}"><span>Agent Reliability</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'can-ai-agents-be-trusted-with-real/' | relative_url }}"><span>Agent Security</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'when-ai-agents-use-tools-who-controls/' | relative_url }}"><span>Agent Security</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'why-ai-agents-break-down-over-long-tasks/' | relative_url }}"><span>Long Horizon Reliability</span><small>1 page</small></a>
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
@@ -422,59 +422,59 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer home-vertical-toggle-spacer-locked" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-artificial-intelligence-agents-cap-64db3f" data-node-kind="root" data-semantic-level="root">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'artificial-intelligence-agents/' | relative_url }}" title="AI Agents">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'artificial-intelligence-agents/' | relative_url }}" title="AI Agent Limits">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">AI Agents</span>
-<span class="ct-node-title-full">What AI Agents Can Do, and Where They Still Fail</span>
-<span class="ct-node-summary">Artificial intelligence agents are systems that pursue a goal over several steps by combining a model or policy with memory, tools and an environment in which to act. That combination produces real capability: agents can decompose tasks, retrieve information, call APIs, write and test code, or respond to sensor data in physical settings.</span>
+<span class="ct-node-label">AI Agent Limits</span>
+<span class="ct-node-title-full">AI Agents Can Act, But Can They Be Trusted?</span>
+<span class="ct-node-summary">AI agents are software systems that use a language model or learned policy to plan, remember, call tools and act over multiple steps. They can already help with bounded work such as code assistance, structured workflow automation, research support and controlled robot demonstrations, but a successful demonstration is not the same as dependable operation.</span>
 </span>
 </a>
 <span class="ct-node-badge" title="3 pages" aria-label="3 pages">3 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'artificial-intelligence-agents/' | relative_url }}" title="AI Agents" aria-label="Browse the topic hub for AI Agents">Browse the topic hub for AI Agents</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'artificial-intelligence-agents/' | relative_url }}" title="AI Agent Limits" aria-label="Browse the topic hub for AI Agent Limits">Browse the topic hub for AI Agent Limits</a>
 </div>
 </div>
 </div>
 <div class="home-vertical-children" id="home-vertical-children-node-artificial-intelligence-agents-cap-64db3f">
-<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-agent-reliability-evaluation-c8dc23" data-semantic-level="l1">
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-ai-agent-tool-security-2e420e" data-semantic-level="l1">
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
-<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-agent-reliability-evaluation-c8dc23" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'why-ai-agents-pass-benchmarks-and-still/' | relative_url }}" title="Why AI Agents Pass Benchmarks and Still Fail the Job">
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-ai-agent-tool-security-2e420e" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'when-ai-agents-use-tools-who-controls/' | relative_url }}" title="When AI Agents Use Tools, Who Controls the Damage? | AI Agent Limits">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
-</div>
-<span class="ct-node-content">
-<span class="ct-node-label">Agent Reliability</span>
-<span class="ct-node-title-full">Why AI Agents Pass Benchmarks and Still Fail the Job</span>
-<span class="ct-node-summary">Headline benchmark scores say little about whether an agent repeats its success, recovers from errors, or fails in a way you can survive.</span>
-</span>
-</a>
-<div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'why-ai-agents-pass-benchmarks-and-still/' | relative_url }}" title="Why AI Agents Pass Benchmarks and Still Fail the Job" aria-label="Browse the topic hub for Agent Reliability">Browse the topic hub for Agent Reliability</a>
-</div>
-</div>
-</div>
-</div>
-<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-agent-security-permissions-273fa5" data-semantic-level="l1">
-<div class="home-vertical-node-row">
-<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
-<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-agent-security-permissions-273fa5" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'can-ai-agents-be-trusted-with-real/' | relative_url }}" title="Can AI Agents Be Trusted with Real Passwords and Permissions?">
-<div class="ct-node-thumb">
-<img src="{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Agent Security</span>
-<span class="ct-node-title-full">Can AI Agents Be Trusted with Real Passwords and Permissions?</span>
-<span class="ct-node-summary">An agent that can read files and call tools can be tricked into leaking data, so its permissions matter as much as its model.</span>
+<span class="ct-node-title-full">When AI Agents Use Tools, Who Controls the Damage?</span>
+<span class="ct-node-summary">Giving an AI agent tools and credentials creates a security problem that cannot be solved by better prompts alone.</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'can-ai-agents-be-trusted-with-real/' | relative_url }}" title="Can AI Agents Be Trusted with Real Passwords and Permissions?" aria-label="Browse the topic hub for Agent Security">Browse the topic hub for Agent Security</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'when-ai-agents-use-tools-who-controls/' | relative_url }}" title="When AI Agents Use Tools, Who Controls the Damage? | AI Agent Limits" aria-label="Browse the topic hub for Agent Security">Browse the topic hub for Agent Security</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-long-horizon-agent-reliability-2b16ba" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-artificial-intelligence-agents-cap-64db3f-long-horizon-agent-reliability-2b16ba" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'why-ai-agents-break-down-over-long-tasks/' | relative_url }}" title="Why AI Agents Break Down Over Long Tasks | AI Agent Limits">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">Long Horizon Reliability</span>
+<span class="ct-node-title-full">Why AI Agents Break Down Over Long Tasks</span>
+<span class="ct-node-summary">An agent that is right at nearly every step can still fail most long tasks once small mistakes compound and tasks drift.</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'why-ai-agents-break-down-over-long-tasks/' | relative_url }}" title="Why AI Agents Break Down Over Long Tasks | AI Agent Limits" aria-label="Browse the topic hub for Long Horizon Reliability">Browse the topic hub for Long Horizon…</a>
 </div>
 </div>
 </div>
@@ -482,7 +482,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-artificial-intelligence-agents-cap-64db3f", "kind": "root", "depth": 0, "level": 1, "basename": "Artificial_intelligence_agents_cap_64db3f", "label": "AI Agents", "display_label": "AI Agents", "full_label": "AI Agents", "catchy_title": "What AI Agents Can Do, and Where They Still Fail", "url": "{{ 'artificial-intelligence-agents/' | relative_url }}", "parent_id": "", "count": 3, "semantic_level": "root", "child_total": 2, "level_label": "Overview", "summary": "Artificial intelligence agents are systems that pursue a goal over several steps by combining a model or policy with memory, tools and an environment in which to act. That combination produces real capability: agents can decompose tasks", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for AI Agents"}, {"id": "node-artificial-intelligence-agents-cap-64db3f-agent-reliability-evaluation-c8dc23", "kind": "branch", "depth": 1, "level": 2, "basename": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23", "label": "Agent Reliability", "display_label": "Agent Reliability", "full_label": "Why AI Agents Pass Benchmarks and Still Fail the Job", "catchy_title": "Why AI Agents Pass Benchmarks and Still Fail the Job", "url": "{{ 'why-ai-agents-pass-benchmarks-and-still/' | relative_url }}", "parent_id": "node-artificial-intelligence-agents-cap-64db3f", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Headline benchmark scores say little about whether an agent repeats its success, recovers from errors, or fails in a way you can survive.", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Agent Reliability"}, {"id": "node-artificial-intelligence-agents-cap-64db3f-agent-security-permissions-273fa5", "kind": "branch", "depth": 1, "level": 2, "basename": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5", "label": "Agent Security", "display_label": "Agent Security", "full_label": "Can AI Agents Be Trusted with Real Passwords and Permissions?", "catchy_title": "Can AI Agents Be Trusted with Real Passwords and Permissions?", "url": "{{ 'can-ai-agents-be-trusted-with-real/' | relative_url }}", "parent_id": "node-artificial-intelligence-agents-cap-64db3f", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "An agent that can read files and call tools can be tricked into leaking data, so its permissions matter as much as its model.", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Agent Security"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-artificial-intelligence-agents-cap-64db3f", "kind": "root", "depth": 0, "level": 1, "basename": "Artificial_intelligence_agents_cap_64db3f", "label": "AI Agent Limits", "display_label": "AI Agent Limits", "full_label": "AI Agent Limits", "catchy_title": "AI Agents Can Act, But Can They Be Trusted?", "url": "{{ 'artificial-intelligence-agents/' | relative_url }}", "parent_id": "", "count": 3, "semantic_level": "root", "child_total": 2, "level_label": "Overview", "summary": "AI agents are software systems that use a language model or learned policy to plan, remember, call tools and act over multiple steps. They can already help with bounded work such as code assistance, structured workflow automation, research", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for AI Agent Limits"}, {"id": "node-artificial-intelligence-agents-cap-64db3f-ai-agent-tool-security-2e420e", "kind": "branch", "depth": 1, "level": 2, "basename": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e", "label": "Agent Security", "display_label": "Agent Security", "full_label": "When AI Agents Use Tools, Who Controls the Damage? | AI Agent Limits", "catchy_title": "When AI Agents Use Tools, Who Controls the Damage?", "url": "{{ 'when-ai-agents-use-tools-who-controls/' | relative_url }}", "parent_id": "node-artificial-intelligence-agents-cap-64db3f", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Giving an AI agent tools and credentials creates a security problem that cannot be solved by better prompts alone.", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Agent Security"}, {"id": "node-artificial-intelligence-agents-cap-64db3f-long-horizon-agent-reliability-2b16ba", "kind": "branch", "depth": 1, "level": 2, "basename": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba", "label": "Long Horizon Reliability", "display_label": "Long Horizon Reliability", "full_label": "Why AI Agents Break Down Over Long Tasks | AI Agent Limits", "catchy_title": "Why AI Agents Break Down Over Long Tasks", "url": "{{ 'why-ai-agents-break-down-over-long-tasks/' | relative_url }}", "parent_id": "node-artificial-intelligence-agents-cap-64db3f", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "An agent that is right at nearly every step can still fail most long tasks once small mistakes compound and tasks drift.", "image": "{{ 'assets/images/Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Long Horizon…", "cta_aria": "Browse the topic hub for Long Horizon Reliability"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

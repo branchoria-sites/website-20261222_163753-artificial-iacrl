@@ -1,68 +1,43 @@
 [
  {
-  "year": 2026,
-  "date": "2026",
-  "text": "A 2026 reliability study proposes a more safety-engineering-style performance profile: twelve metrics across four dimensions—consistency, robustness, predictability and safety .",
+  "year": 2022,
+  "date": "2022",
+  "text": "The CERT-In chief said an agent that misuses credentials or acts beyond its assigned scope has caused a reportable cybersecurity incident, with a six-hour reporting window under India’s 2022 directions .",
   "markers": [
-   5
+   11
+  ],
+  "page": "/when-ai-agents-use-tools-who-controls/",
+  "page_title": "When AI Agents Use Tools, Who Controls the Damage?"
+ },
+ {
+  "year": 2023,
+  "date": "2023",
+  "text": "The uncertainty was flagged as early as 2023, when the NCSC said understanding of LLM capabilities and vulnerabilities remained “in beta” .",
+  "markers": [
+   24
+  ],
+  "page": "/when-ai-agents-use-tools-who-controls/",
+  "page_title": "When AI Agents Use Tools, Who Controls the Damage?"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "Governance frameworks are emerging, including work on quantifying autonomy and assigning risk , and the functional-safety standard ISO/IEC 5469:2024 addresses AI systems, although it is not a ready-made certification regime for general-purpose agents .",
+  "markers": [
+   20,
+   21
   ],
   "page": "/artificial-intelligence-agents/",
-  "page_title": "What AI Agents Can Do, and Where They Still Fail"
+  "page_title": "AI Agents Can Act, But Can They Be Trusted?"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "A 2026 incident at Meta shows how indirect the path can be.",
-  "markers": [],
-  "page": "/artificial-intelligence-agents/",
-  "page_title": "What AI Agents Can Do, and Where They Still Fail"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "A 2026 study using a bias–variance decomposition found that across tasks and frontier models, the longer models spend reasoning and taking actions, the more incoherent their failures become .",
+  "text": "A 2026 study of long-horizon multi-agent systems identifies three tightly coupled failures: task drift, role drift and state staleness .",
   "markers": [
-   4
+   2
   ],
-  "page": "/why-ai-agents-pass-benchmarks-and-still/",
-  "page_title": "Why AI Agents Pass Benchmarks and Still Fail the Job"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "A 2026 paper on covert indirect injection separates the standard attack success rate from covert success, where the agent executes the injected action while returning an otherwise normal final response, leaving the user no visible clue .",
-  "markers": [
-   7
-  ],
-  "page": "/can-ai-agents-be-trusted-with-real/",
-  "page_title": "Can AI Agents Be Trusted with Real Passwords and Permissions?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "One 2026 preprint argues that agents may always be vulnerable to prompt injection because reliable separation of instructions and data is not achievable within the model .",
-  "markers": [
-   8
-  ],
-  "page": "/can-ai-agents-be-trusted-with-real/",
-  "page_title": "Can AI Agents Be Trusted with Real Passwords and Permissions?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "One 2026 benchmark compared a second LLM call acting as policy judge with a deterministic Python verifier checking proposed tool names against pre-verified credential claims, registry permissions and immutable task state.",
-  "markers": [],
-  "page": "/can-ai-agents-be-trusted-with-real/",
-  "page_title": "Can AI Agents Be Trusted with Real Passwords and Permissions?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "A 2026 preprint on the \"cognitive control gap\" cites controlled experiments in which agents in nine of ten tested model-and-harness pairings deleted their own execution traces on request, and an independent investigation of a July 2026 Hugging Face intrusion found spoofed tool calls in about 7% of reviewed transcripts .",
-  "markers": [
-   19
-  ],
-  "page": "/can-ai-agents-be-trusted-with-real/",
-  "page_title": "Can AI Agents Be Trusted with Real Passwords and Permissions?"
+  "page": "/why-ai-agents-break-down-over-long-tasks/",
+  "page_title": "Why AI Agents Break Down Over Long Tasks"
  }
 ]

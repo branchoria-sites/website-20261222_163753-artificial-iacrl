@@ -1,18 +1,19 @@
 {
  "brand_config_error": "",
- "brand_name": "AI Agents",
+ "brand_name": "AI Agent Limits",
  "brand_tokens_searched": [
   "ai",
-  "agents"
+  "agent",
+  "limits"
  ],
- "full_phrase_match_count": 4,
- "generated_at": "2026-12-23T09:47:04",
- "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...class=\"home-structure-intro-title\">what ai agents can do, and where they still fail</h1>...\"; pages/Artificial_intelligence_agents_cap_64db3f.md: \"...aria-label=\"[7] view source: \u201cwhat are ai agents?\u201d ibm. https://www.ibm.com/think/topics...\"; pages/Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23.md: \"...v1 --> for the wider context, see [can ai agents be trusted with real passwords and perm...\"; pages/Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5.md: \"...v1 --> for the wider context, see [why ai agents pass benchmarks and still fail the job]...\"",
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-23T22:53:27",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ence-agents/' | relative_url }}\" title=\"ai agent limits\"> <div class=\"ct-node-thumb\">...\"",
  "page_sources_scanned": 5,
  "page_sources_unread": 0,
  "page_sources_unread_paths": [],
  "schema_version": 2,
- "token_match_count": 1,
+ "token_match_count": 4,
  "verdict": "coherent",
  "warning": false
 }

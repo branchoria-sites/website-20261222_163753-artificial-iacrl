@@ -10,9 +10,10 @@ page_heading_title: 'Artificial intelligence agents capabilities reliab: All Top
 nav_short_title: All Topics
 permalink: /artificial-intelligence-agents-capabilities-reliab/contents/
 description: Guide to sub-topic pages of Artificial intelligence agents capabilities
-  reliab, covering Agent Reliability and Agent Security.
+  reliab, covering Agent Security and Long Horizon Reliability.
 breadcrumb_title: 'Artificial intelligence agents capabilities reliab: All Topics'
-date: '2026'
+date: '2026-12-23 22:52:24'
+last_modified_at: '2026-12-23 22:52:24'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -26,15 +27,15 @@ parent_nav_short_title: Artificial intelligence agents capabilities reliab
 parent_permalink: /artificial-intelligence-agents/
 seo_title: 'Artificial intelligence agents capabilities reliab: All'
 header:
-  og_image: /assets/images/Artificial_intelligence_agents_cap_64db3f-overview-social-f18ff398ff.jpg
-social_image_alt: Preview card for "What AI Agents Can Do, and Where They Still Fail",
-  with A desktop robot arm on a workbench extends toward a small component while an
-  engineer's hand rests on a red stop beside the title.
+  og_image: /assets/images/Artificial_intelligence_agents_cap_64db3f-overview-social-e2d8806884.jpg
+social_image_alt: Preview card for "AI Agents Can Act, But Can They Be Trusted?",
+  with A white humanoid robot arm reaches toward a laptop on a cluttered laboratory
+  desk while a researcher watches through beside the title.
 ---
 
 ## Explore Topics in Artificial intelligence agents capabilities reliab
 
 The following pages expand on the main [Artificial intelligence agents capabilities reliab]({{ '/artificial-intelligence-agents/' | relative_url }}) page and cover its key branches in.
 
-- [Agent Reliability]({{ '/why-ai-agents-pass-benchmarks-and-still/' | relative_url }})
-- [Agent Security]({{ '/can-ai-agents-be-trusted-with-real/' | relative_url }})
+- [Agent Security]({{ '/when-ai-agents-use-tools-who-controls/' | relative_url }})
+- [Long Horizon Reliability]({{ '/why-ai-agents-break-down-over-long-tasks/' | relative_url }})

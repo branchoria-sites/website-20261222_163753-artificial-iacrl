@@ -12,98 +12,233 @@
         "headings": [
           {
             "level": 1,
-            "text": "What AI Agents Can Do, and Where They Still Fail",
+            "text": "AI Agents Can Act, But Can They Be Trusted?",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
-            "text": "What counts as an agent—and what it does not",
-            "position": 677,
+            "text": "Introduction",
+            "position": 979,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 8842,
+            "position": 10837,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 8987,
+            "position": 10982,
             "id": null
           },
           {
             "level": 2,
-            "text": "Where agents add capability: planning, tools and memory",
-            "position": 20874,
+            "text": "What counts as an AI agent—and what does not",
+            "position": 11968,
             "id": null
           },
           {
             "level": 2,
-            "text": "Reliability is not benchmark accuracy",
-            "position": 34741,
+            "text": "Capabilities that are real—but narrower than the pitch",
+            "position": 27115,
             "id": null
           },
           {
             "level": 2,
-            "text": "Hallucination and grounding: coherent is not correct",
-            "position": 48591,
+            "text": "Reliability fails at the level of the whole task",
+            "position": 38689,
             "id": null
           },
           {
             "level": 2,
-            "text": "Security: the environment is part of the agent",
-            "position": 58568,
+            "text": "Fluent output is not the same as grounded action",
+            "position": 49831,
             "id": null
           },
           {
             "level": 2,
-            "text": "Oversight, control and contested risks",
-            "position": 68672,
+            "text": "Tool access turns untrusted content into a security risk",
+            "position": 56395,
             "id": null
           },
           {
             "level": 2,
-            "text": "A practical test for agent claims",
-            "position": 86142,
+            "text": "Oversight, alignment and governance are still catching up",
+            "position": 66737,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Labour and economic effects: plausible, uneven and unsettled",
+            "position": 77949,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to judge an agent claim before deploying it",
+            "position": 83981,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The defensible near-term model is supervised delegation",
+            "position": 94820,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 106877,
+            "position": 101322,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "Artificial Intelligence Element Wall Art Poster Print Home Decor Gift Idea",
-            "position": 112776,
+            "position": 107221,
             "id": null
           },
           {
             "level": 3,
             "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
-            "position": 117976,
+            "position": 112421,
             "id": null
           },
           {
             "level": 3,
             "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
-            "position": 122324,
+            "position": 116769,
             "id": null
           },
           {
             "level": 3,
             "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
-            "position": 127076,
+            "position": 121521,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 131458,
+            "position": 125903,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "When AI Agents Use Tools, Who Controls the Damage?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 966,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4829,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4974,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The controls to put in place first",
+            "position": 5982,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why tool access makes prompt injection worse",
+            "position": 27900,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Permission design: the blast radius matters more than the prompt",
+            "position": 39645,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Approval gates and sandboxing: useful, but only under conditions",
+            "position": 46763,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Logging, oversight and incident recovery",
+            "position": 57158,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common traps that make agents look safer than they are",
+            "position": 69543,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 80762,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 86257,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 91045,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 96261,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Artificial Intelligence Element Wall Art Poster Print Home Decor Gift Idea",
+            "position": 101045,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 105411,
             "id": null
           }
         ],
@@ -117,252 +252,6 @@
         },
         "summary": {
           "total_headings": 16,
-          "violation_count": 0,
-          "h1_count": 1
-        }
-      }
-    },
-    {
-      "path": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23.md",
-      "audit": {
-        "schema_version": 1,
-        "headings": [
-          {
-            "level": 1,
-            "text": "Why AI Agents Pass Benchmarks and Still Fail the Job",
-            "position": 0,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Introduction",
-            "position": 853,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Follow this branch",
-            "position": 3576,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "More in this section",
-            "position": 3721,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "The shortest reliability test: seven steps",
-            "position": 4739,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Why long tasks fail when each step looks good",
-            "position": 18540,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What reliability actually measures",
-            "position": 27299,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "How to design a measurement that resembles the job",
-            "position": 35060,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Pitfalls that make agents look more reliable than they are",
-            "position": 46297,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Troubleshooting a long task that keeps failing",
-            "position": 58239,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What the evidence supports—and what is still contested",
-            "position": 68925,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Marketplace Samples",
-            "position": 84070,
-            "id": "merchant-block-title"
-          },
-          {
-            "level": 3,
-            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
-            "position": 89525,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
-            "position": 93877,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
-            "position": 98657,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
-            "position": 103873,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Endnotes",
-            "position": 107427,
-            "id": null
-          }
-        ],
-        "measured_zero": false,
-        "skipped_levels": [],
-        "multiple_h1": [],
-        "no_initial_h1": false,
-        "empty_headings": [],
-        "advisories": {
-          "no_subsection_after_h1": []
-        },
-        "summary": {
-          "total_headings": 17,
-          "violation_count": 0,
-          "h1_count": 1
-        }
-      }
-    },
-    {
-      "path": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5.md",
-      "audit": {
-        "schema_version": 1,
-        "headings": [
-          {
-            "level": 1,
-            "text": "Can AI Agents Be Trusted with Real Passwords and Permissions?",
-            "position": 0,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Introduction",
-            "position": 998,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Follow this branch",
-            "position": 5612,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "More in this section",
-            "position": 5757,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "How prompt injection hijacks a helpful agent",
-            "position": 6774,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Scoped permissions and sandboxing: giving agents less authority",
-            "position": 21788,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Human oversight is a weak link, not a guarantee",
-            "position": 39257,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "Why the Meta leak is an oversight failure",
-            "position": 48615,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What layered defences can and cannot do",
-            "position": 53852,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Contested claims and thin evidence",
-            "position": 78030,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "A practical checklist before giving an agent real credentials",
-            "position": 85570,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Marketplace Samples",
-            "position": 99362,
-            "id": "merchant-block-title"
-          },
-          {
-            "level": 3,
-            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
-            "position": 104813,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "Artificial Intelligence Element Wall Art Poster Print Home Decor Gift Idea",
-            "position": 109563,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
-            "position": 114757,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
-            "position": 119131,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Endnotes",
-            "position": 122679,
-            "id": null
-          }
-        ],
-        "measured_zero": false,
-        "skipped_levels": [],
-        "multiple_h1": [],
-        "no_initial_h1": false,
-        "empty_headings": [],
-        "advisories": {
-          "no_subsection_after_h1": []
-        },
-        "summary": {
-          "total_headings": 17,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -396,6 +285,117 @@
         },
         "summary": {
           "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why AI Agents Break Down Over Long Tasks",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1044,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1189,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2194,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The shortest reliable path: bound the task, then the errors",
+            "position": 8189,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The compounding-error arithmetic",
+            "position": 13260,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where long tasks break: memory, planning and recovery",
+            "position": 17429,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to evaluate and bound long-horizon reliability",
+            "position": 26917,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pitfalls that make long-horizon demonstrations look stronger than they are",
+            "position": 33389,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 42449,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "A I Artificial Intelligence 4 Movie Poster Art Print Film Collector Dark RoomDec",
+            "position": 48364,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Artificial Intelligence Element Wall Art Poster Print Home Decor Gift Idea",
+            "position": 53982,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 59582,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 64758,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 68276,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
           "violation_count": 0,
           "h1_count": 1
         }

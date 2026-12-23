@@ -1,69 +1,69 @@
 {
   "version": 1,
   "page_count": 3,
-  "total_page_seconds": 73.3942,
-  "average_page_seconds": 24.4647,
+  "total_page_seconds": 73.8425,
+  "average_page_seconds": 24.6142,
   "phase_totals_seconds": {
-    "media_svg": 33.2597,
-    "youtube": 26.7058,
-    "monetization": 11.5675,
-    "content_assembly": 0.9088,
-    "quality_write": 0.6946,
-    "content_cleanup_final": 0.1747,
-    "internal_links": 0.0809,
-    "content_cleanup_initial": 0.0019,
+    "media_svg": 35.0282,
+    "youtube": 31.9498,
+    "monetization": 5.3301,
+    "content_assembly": 0.669,
+    "quality_write": 0.575,
+    "content_cleanup_final": 0.1709,
+    "internal_links": 0.1174,
+    "content_cleanup_initial": 0.0017,
     "preparation": 0.0003
   },
   "slowest_pages": [
     {
+      "base_name": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 31.7503,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.038,
+        "content_cleanup_final": 0.0407,
+        "media_svg": 11.4377,
+        "youtube": 18.8866,
+        "content_assembly": 0.1117,
+        "monetization": 1.1003,
+        "quality_write": 0.1346
+      }
+    },
+    {
       "base_name": "Artificial_intelligence_agents_cap_64db3f",
       "level": 1,
       "outcome": "rebuilt",
-      "total_seconds": 25.4713,
+      "total_seconds": 21.5338,
       "phases": {
         "preparation": 0.0001,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.0248,
-        "content_cleanup_final": 0.0586,
-        "media_svg": 10.9648,
-        "youtube": 5.7886,
-        "content_assembly": 0.3791,
-        "monetization": 8.0289,
-        "quality_write": 0.2258
+        "internal_links": 0.0402,
+        "content_cleanup_final": 0.0578,
+        "media_svg": 11.1907,
+        "youtube": 6.6024,
+        "content_assembly": 0.3186,
+        "monetization": 3.0889,
+        "quality_write": 0.2346
       }
     },
     {
-      "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5",
+      "base_name": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 24.4999,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.0303,
-        "content_cleanup_final": 0.0662,
-        "media_svg": 11.2944,
-        "youtube": 10.4365,
-        "content_assembly": 0.2762,
-        "monetization": 2.1626,
-        "quality_write": 0.2328
-      }
-    },
-    {
-      "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 23.423,
+      "total_seconds": 20.5584,
       "phases": {
         "preparation": 0.0001,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.0258,
-        "content_cleanup_final": 0.0499,
-        "media_svg": 11.0005,
-        "youtube": 10.4807,
-        "content_assembly": 0.2535,
-        "monetization": 1.376,
-        "quality_write": 0.236
+        "internal_links": 0.0392,
+        "content_cleanup_final": 0.0724,
+        "media_svg": 12.3998,
+        "youtube": 6.4608,
+        "content_assembly": 0.2387,
+        "monetization": 1.1409,
+        "quality_write": 0.2058
       }
     }
   ],
@@ -72,51 +72,51 @@
       "base_name": "Artificial_intelligence_agents_cap_64db3f",
       "level": 1,
       "outcome": "rebuilt",
-      "total_seconds": 25.4713,
+      "total_seconds": 21.5338,
       "phases": {
         "preparation": 0.0001,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.0248,
-        "content_cleanup_final": 0.0586,
-        "media_svg": 10.9648,
-        "youtube": 5.7886,
-        "content_assembly": 0.3791,
-        "monetization": 8.0289,
-        "quality_write": 0.2258
+        "internal_links": 0.0402,
+        "content_cleanup_final": 0.0578,
+        "media_svg": 11.1907,
+        "youtube": 6.6024,
+        "content_assembly": 0.3186,
+        "monetization": 3.0889,
+        "quality_write": 0.2346
       }
     },
     {
-      "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5",
+      "base_name": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 24.4999,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.0303,
-        "content_cleanup_final": 0.0662,
-        "media_svg": 11.2944,
-        "youtube": 10.4365,
-        "content_assembly": 0.2762,
-        "monetization": 2.1626,
-        "quality_write": 0.2328
-      }
-    },
-    {
-      "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 23.423,
+      "total_seconds": 20.5584,
       "phases": {
         "preparation": 0.0001,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.0258,
-        "content_cleanup_final": 0.0499,
-        "media_svg": 11.0005,
-        "youtube": 10.4807,
-        "content_assembly": 0.2535,
-        "monetization": 1.376,
-        "quality_write": 0.236
+        "internal_links": 0.0392,
+        "content_cleanup_final": 0.0724,
+        "media_svg": 12.3998,
+        "youtube": 6.4608,
+        "content_assembly": 0.2387,
+        "monetization": 1.1409,
+        "quality_write": 0.2058
+      }
+    },
+    {
+      "base_name": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 31.7503,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.038,
+        "content_cleanup_final": 0.0407,
+        "media_svg": 11.4377,
+        "youtube": 18.8866,
+        "content_assembly": 0.1117,
+        "monetization": 1.1003,
+        "quality_write": 0.1346
       }
     }
   ],
@@ -133,17 +133,17 @@
     "reused_pages": 0,
     "rebuilt_pages": 3,
     "error_pages": 0,
-    "page_work_wall_seconds": 37.4944,
-    "rebuilt_pages_per_minute": 4.8007,
-    "queued_rebuild_pages_per_minute": 4.8007,
-    "apparent_page_work_speedup": 1.9575,
+    "page_work_wall_seconds": 46.5793,
+    "rebuilt_pages_per_minute": 3.8644,
+    "queued_rebuild_pages_per_minute": 3.8644,
+    "apparent_page_work_speedup": 1.5853,
     "worker_cpu_clock": "process",
-    "worker_cpu_seconds": 37.2655,
-    "worker_process_cpu_seconds": 37.2655,
-    "worker_thread_cpu_seconds": 37.2187,
-    "worker_cpu_to_wall_ratio": 0.9939,
-    "page_work_parallel_efficiency": 0.6525,
-    "worker_cpu_per_slot": 0.3313,
+    "worker_cpu_seconds": 37.5,
+    "worker_process_cpu_seconds": 37.5,
+    "worker_thread_cpu_seconds": 37.4375,
+    "worker_cpu_to_wall_ratio": 0.8051,
+    "page_work_parallel_efficiency": 0.5284,
+    "worker_cpu_per_slot": 0.2684,
     "youtube_cache_prepare": {
       "entries": 12,
       "updated": false,
@@ -154,88 +154,88 @@
       "successful_pages": 3,
       "failed_pages": 0,
       "worker_summary": {
-        "7512": {
+        "45644": {
           "pages": 1,
           "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 25.4812,
-          "max_worker_seconds": 25.4812,
-          "total_worker_process_cpu_seconds": 12.2812,
-          "total_worker_thread_cpu_seconds": 12.25,
-          "total_worker_cpu_seconds": 12.2812,
+          "total_worker_seconds": 21.5436,
+          "max_worker_seconds": 21.5436,
+          "total_worker_process_cpu_seconds": 12.6562,
+          "total_worker_thread_cpu_seconds": 12.6406,
+          "total_worker_cpu_seconds": 12.6562,
           "last_base_name": "Artificial_intelligence_agents_cap_64db3f"
         },
-        "24208": {
+        "14288": {
           "pages": 1,
           "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 24.5103,
-          "max_worker_seconds": 24.5103,
-          "total_worker_process_cpu_seconds": 12.5312,
-          "total_worker_thread_cpu_seconds": 12.5156,
-          "total_worker_cpu_seconds": 12.5312,
-          "last_base_name": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5"
+          "total_worker_seconds": 20.5671,
+          "max_worker_seconds": 20.5671,
+          "total_worker_process_cpu_seconds": 12.8594,
+          "total_worker_thread_cpu_seconds": 12.8438,
+          "total_worker_cpu_seconds": 12.8594,
+          "last_base_name": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e"
         },
-        "31732": {
+        "51276": {
           "pages": 1,
           "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 23.4317,
-          "max_worker_seconds": 23.4317,
-          "total_worker_process_cpu_seconds": 12.4531,
-          "total_worker_thread_cpu_seconds": 12.4531,
-          "total_worker_cpu_seconds": 12.4531,
-          "last_base_name": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23"
+          "total_worker_seconds": 31.7584,
+          "max_worker_seconds": 31.7584,
+          "total_worker_process_cpu_seconds": 11.9844,
+          "total_worker_thread_cpu_seconds": 11.9531,
+          "total_worker_cpu_seconds": 11.9844,
+          "last_base_name": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba"
         }
       },
       "slowest_worker_pages": [
         {
+          "base_name": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba",
+          "level": 2,
+          "success": true,
+          "worker_pid": 51276,
+          "worker_duration_seconds": 31.7584,
+          "worker_process_cpu_seconds": 11.9844,
+          "worker_thread_cpu_seconds": 11.9531,
+          "total_seconds": 31.7503,
+          "worker_started_at_utc": "2026-12-23T22:52:38.876530Z",
+          "worker_finished_at_utc": "2026-12-23T22:53:10.626846Z",
+          "result_merge_seconds": 0.0
+        },
+        {
           "base_name": "Artificial_intelligence_agents_cap_64db3f",
           "level": 1,
           "success": true,
-          "worker_pid": 7512,
-          "worker_duration_seconds": 25.4812,
-          "worker_process_cpu_seconds": 12.2812,
-          "worker_thread_cpu_seconds": 12.25,
-          "total_seconds": 25.4713,
-          "worker_started_at_utc": "2026-12-23T09:46:12.675161Z",
-          "worker_finished_at_utc": "2026-12-23T09:46:38.146468Z",
+          "worker_pid": 45644,
+          "worker_duration_seconds": 21.5436,
+          "worker_process_cpu_seconds": 12.6562,
+          "worker_thread_cpu_seconds": 12.6406,
+          "total_seconds": 21.5338,
+          "worker_started_at_utc": "2026-12-23T22:52:28.865693Z",
+          "worker_finished_at_utc": "2026-12-23T22:52:50.399564Z",
           "result_merge_seconds": 0.0
         },
         {
-          "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5",
+          "base_name": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e",
           "level": 2,
           "success": true,
-          "worker_pid": 24208,
-          "worker_duration_seconds": 24.5103,
-          "worker_process_cpu_seconds": 12.5312,
-          "worker_thread_cpu_seconds": 12.5156,
-          "total_seconds": 24.4999,
-          "worker_started_at_utc": "2026-12-23T09:46:17.115602Z",
-          "worker_finished_at_utc": "2026-12-23T09:46:41.615544Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23",
-          "level": 2,
-          "success": true,
-          "worker_pid": 31732,
-          "worker_duration_seconds": 23.4317,
-          "worker_process_cpu_seconds": 12.4531,
-          "worker_thread_cpu_seconds": 12.4531,
-          "total_seconds": 23.423,
-          "worker_started_at_utc": "2026-12-23T09:46:22.162060Z",
-          "worker_finished_at_utc": "2026-12-23T09:46:45.585116Z",
+          "worker_pid": 14288,
+          "worker_duration_seconds": 20.5671,
+          "worker_process_cpu_seconds": 12.8594,
+          "worker_thread_cpu_seconds": 12.8438,
+          "total_seconds": 20.5584,
+          "worker_started_at_utc": "2026-12-23T22:52:33.589555Z",
+          "worker_finished_at_utc": "2026-12-23T22:52:54.147983Z",
           "result_merge_seconds": 0.0
         }
       ],
       "cpu_clock": "process",
-      "worker_cpu_seconds": 37.2655,
-      "total_worker_cpu_seconds": 37.2655,
-      "worker_process_cpu_seconds": 37.2655,
-      "worker_thread_cpu_seconds": 37.2187,
-      "total_worker_process_cpu_seconds": 37.2655,
-      "total_worker_thread_cpu_seconds": 37.2187
+      "worker_cpu_seconds": 37.5,
+      "total_worker_cpu_seconds": 37.5,
+      "worker_process_cpu_seconds": 37.5,
+      "worker_thread_cpu_seconds": 37.4375,
+      "total_worker_process_cpu_seconds": 37.5,
+      "total_worker_thread_cpu_seconds": 37.4375
     }
   }
 }

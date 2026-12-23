@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T09:47:04.087592Z",
+  "generated_at_utc": "2026-12-23T22:53:27.086666Z",
   "mode": "warn_only",
   "summary": {
     "pages_with_stage2_metadata": 3,
@@ -26,22 +26,22 @@
     },
     {
       "basename": "Artificial_intelligence_agents_cap_64db3f",
-      "title": "What AI Agents Can Do, and Where They Still Fail",
+      "title": "AI Agents Can Act, But Can They Be Trusted?",
       "infographic_count": 3,
       "templates": [
+        "cards_grid",
         "timeline_chain",
-        "fact_box_sidebar",
-        "cards_grid"
+        "fact_box_sidebar"
       ],
       "roles": [
-        "chronology",
         "summary",
+        "chronology",
         "summary"
       ],
       "titles": [
-        "LLM Agent Task Execution",
-        "Safety Engineering Reliability Metrics",
-        "Adversarial Machine Learning Risks"
+        "Architecture of Modern LLM Agents",
+        "Reliability Decay in Long Horizon Tasks",
+        "Defensible Controls for Tool Access"
       ],
       "role_diversity_count": 2,
       "max_title_similarity": 0.0,
@@ -49,23 +49,23 @@
       "warning_reasons": []
     },
     {
-      "basename": "Artificial_intelligence_agents_cap_64db3f_agent_reliability_evaluation_c8dc23",
-      "title": "Why AI Agents Pass Benchmarks and Still Fail the Job",
+      "basename": "Artificial_intelligence_agents_cap_64db3f_ai_agent_tool_security_2e420e",
+      "title": "When AI Agents Use Tools, Who Controls the Damage?",
       "infographic_count": 3,
       "templates": [
-        "cards_grid",
-        "versus",
-        "tug_of_war"
+        "timeline_history",
+        "comparison_columns",
+        "versus"
       ],
       "roles": [
-        "summary",
+        "chronology",
         "comparison",
-        "other"
+        "comparison"
       ],
       "titles": [
-        "Seven Steps for Agent Reliability",
-        "Reliability Metrics for AI Agents",
-        "Hidden Risks of Long Horizon Tasks"
+        "Agent Incident Containment Protocol",
+        "Agent Permission Risk Categories",
+        "NCSC Prompt Injection Realities"
       ],
       "role_diversity_count": 2,
       "max_title_similarity": 0.143,
@@ -73,26 +73,26 @@
       "warning_reasons": []
     },
     {
-      "basename": "Artificial_intelligence_agents_cap_64db3f_agent_security_permissions_273fa5",
-      "title": "Can AI Agents Be Trusted with Real Passwords and Permissions?",
+      "basename": "Artificial_intelligence_agents_cap_64db3f_long_horizon_agent_reliability_2b16ba",
+      "title": "Why AI Agents Break Down Over Long Tasks",
       "infographic_count": 3,
       "templates": [
-        "structure_anatomy",
-        "shield",
-        "comparison_columns"
+        "waterfall",
+        "myth_facts",
+        "process_chevrons"
       ],
       "roles": [
-        "taxonomy",
-        "other",
-        "comparison"
+        "data",
+        "myth_busting",
+        "process"
       ],
       "titles": [
-        "Indirect Prompt Injection Mechanisms",
-        "Deterministic Policy Gates and Sandboxing",
-        "Oversight Failures and the Meta Leak"
+        "Compounding Error Arithmetic in AI Agents",
+        "Long Horizon Multi Agent Failure Modes",
+        "Reliability Controls for Long Horizon Tasks"
       ],
-      "role_diversity_count": 2,
-      "max_title_similarity": 0.0,
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.222,
       "review_recommended": false,
       "warning_reasons": []
     }

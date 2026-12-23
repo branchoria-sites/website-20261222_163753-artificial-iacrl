@@ -1,14 +1,14 @@
 sidebar_generated:
 - title: Artificial intelligence agents...
-  title_full: What AI Agents Can Do, and Where They Still Fail
+  title_full: AI Agents Can Act, But Can They Be Trusted?
   url: /artificial-intelligence-agents/
   children:
-  - title: Agent Reliability
-    title_full: Why AI Agents Pass Benchmarks and Still Fail the Job
-    url: /why-ai-agents-pass-benchmarks-and-still/
   - title: Agent Security
-    title_full: Can AI Agents Be Trusted with Real Passwords and Permissions?
-    url: /can-ai-agents-be-trusted-with-real/
+    title_full: When AI Agents Use Tools, Who Controls the Damage? | AI Agent Limits
+    url: /when-ai-agents-use-tools-who-controls/
+  - title: Long Horizon Reliability
+    title_full: Why AI Agents Break Down Over Long Tasks | AI Agent Limits
+    url: /why-ai-agents-break-down-over-long-tasks/
   - title: All Topics
-    title_full: 'Artificial intelligence agents capabilities reliab: All Topics | AI Agents'
+    title_full: 'Artificial intelligence agents capabilities reliab: All Topics | AI Agent Limits'
     url: /artificial-intelligence-agents-capabilities-reliab/contents/
